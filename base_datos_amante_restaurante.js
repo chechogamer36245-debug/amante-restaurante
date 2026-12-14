@@ -2064,9 +2064,9 @@
           3: {
             nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • Lun 14 Dic)",
             subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • Inicio)",
-            cierre: "14.12.2026 • 09:02 (Semana 3 en curso)",
+            cierre: "14.12.2026 • 18:25 (Semana 3 en curso)",
             resumenPlatos: "Jornada Lun 14 Dic iniciada (compras de arranque registradas)",
-            superavitBadge: "Compras Sem 3: $279.160 COP (Cocina + Bebidas)",
+            superavitBadge: "Compras Sem 3: $289.160 COP (Cocina + Bebidas + Extras)",
             margenBrutoBadge: "Ventas Sem 3: Por cerrar jornada",
             liquidezBadge: "Caja/Bancos Sem 3: $0 COP",
             badgePico: "Arranque Lun 14 Dic • 14.135 kg carnes El Barcino",
@@ -2086,7 +2086,7 @@
               foodCostSub: "$279.160 COP en compras de cocina ($268.2k) y bebidas ($11.0k)",
               laborCostPct: 0,
               laborCostSub: "Pendiente registro de nómina Sem 3",
-              utilidad: -279160,
+              utilidad: -289160,
               utilidadSub: "Compras iniciales Sem 3 antes de cierre de ventas Lun 14 Dic",
               liquidez: 0,
               liquidezSub: "Pendiente cierre Registro Dinero Sem 3",
@@ -2119,9 +2119,9 @@
               nominaDetalle: "Pendiente registro de nómina Sem 3",
               aseo: 0,
               aseoDetalle: "Sin compras de aseo aún en Sem 3",
-              extras: 0,
-              extrasDetalle: "Sin gastos extras aún en Sem 3",
-              utilidadNeta: -279160,
+              extras: 10000,
+              extrasDetalle: "Chantel Torta ($10.000)",
+              utilidadNeta: -289160,
               margenNetoPct: 0
             },
             ventasDiarias: [],
@@ -2129,10 +2129,11 @@
               { fecha: "14.12.26", cat: "Cocina", desc: "Fact. PUVE16544: Pulpa cerdo 3.255kg ($52.08k), Lomo ancho 2.05kg ($86.1k), Pecho 1.495kg ($38.87k), Pernil 3.46kg ($34.6k), Molida 1.005kg ($22.11k), Tocino 1.15kg ($13.8k), Hueso rojo 1.72kg ($8.6k)", prov: "El Barcino", pago: "Crédito", val: 256160, dest: "Cocina" },
               { fecha: "14.12.26", cat: "Cocina", desc: "10 plátanos verdes + 2 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 12000, dest: "Cocina" },
               { fecha: "14.12.26", cat: "Bebidas", desc: "Botellón de agua 20L", prov: "Agua", pago: "Efectivo", val: 6000, dest: "Bebidas" },
-              { fecha: "14.12.26", cat: "Bebidas", desc: "Botellón de agua 18.9L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" }
+              { fecha: "14.12.26", cat: "Bebidas", desc: "Botellón de agua 18.9L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
+              { fecha: "14.12.26", cat: "Extras", desc: "Torta", prov: "Chantel", pago: "Efectivo", val: 10000, dest: "Extras" }
             ],
             nominaDiaria: [],
-            bannerNomina: `<strong>SEMANA 3 DICIEMBRE (14–20 Dic • En Curso):</strong><br>Compras iniciales: Cocina ($268.160), Bebidas ($11.000). Pendiente cierre de ventas y nómina Lun 14 Dic.`
+            bannerNomina: `<strong>SEMANA 3 DICIEMBRE (14–20 Dic • En Curso):</strong><br>Compras iniciales: Cocina ($268.160), Bebidas ($11.000), Extras ($10.000). Pendiente cierre de ventas y nómina Lun 14 Dic.`
           }
         }
       }
@@ -2147,7 +2148,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-14T09:02:00",
+    ultimaActualizacion: "2026-12-14T18:25:00",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
