@@ -2064,7 +2064,7 @@
           3: {
             nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 65 Platos • +$336k)",
             subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 1 Jornada)",
-            cierre: "15.12.2026 • 11:15 (Compras mañana Mar 15 + Ara huevos sincronizadas)",
+            cierre: "15.12.2026 • 15:59 (Compras Mar 15 + Agua 18.5L sincronizadas)",
             resumenPlatos: "65 Almuerzos servidos en 1 jornada (Lun 14 Dic)",
             superavitBadge: "Superávit Operativo Sem 3: +$335.840 COP (+36.29%)",
             margenBrutoBadge: "Labor Cost: 28.09% (Meta Óptima < 35%)",
@@ -2083,7 +2083,7 @@
               ejecValText: "8 Platos (1 Ejec + 7 Esp)",
               ejecSub: "$165.000 COP ($25k Ejec + $140k Esp) + $6k empaques + $33k adic/postres/café",
               foodCostPct: 30.16,
-              foodCostSub: "$665.949 COP en compras de cocina ($648.9k) y bebidas ($17.0k) — incluye mercado Mar 15",
+              foodCostSub: "$670.949 COP en compras de cocina ($648.9k) y bebidas ($22.0k) — incluye mercado Mar 15",
               laborCostPct: 28.09,
               laborCostSub: "$260.000 COP en 1 jornada (Lun 14 Dic • Labor Cost 28.09%)",
               utilidad: 335840,
@@ -2106,12 +2106,12 @@
               empaques: 6000,
               ajustes: 33000,
               ajustesDetalle: "Adiciones ($12.000) + Postres ($9.000) + Café Neto ($6.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 665949,
+              costoMateriaPrima: 670949,
               foodCostPct: 30.16,
               alimentosCocina: 648949,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15: Barcino ($130.6k), Nevado ($177.5k), Che Criollo ($31.1k), Farduss ($27.1k), Ara ($14.5k)",
-              bebidas: 17000,
-              bebidasDetalle: "Lun 14 ($11.000) + Mar 15 Agua ($6.000)",
+              bebidas: 22000,
+              bebidasDetalle: "Lun 14 ($11.000) + Mar 15 Agua ($6.000 + $5.000)",
               utilidadBruta: 646340,
               margenBrutoPct: 69.84,
               nomina: 260000,
@@ -2141,7 +2141,8 @@
               { fecha: "15.12.26", cat: "Cocina", desc: "Recibo 0635: Mercado verduras y papa ($167.460) + Acarreo ($10.000)", prov: "El Nevado", pago: "Efectivo", val: 177460, dest: "Cocina" },
               { fecha: "15.12.26", cat: "Bebidas", desc: "Botellón de agua 20L", prov: "Agua", pago: "Efectivo", val: 6000, dest: "Bebidas" },
               { fecha: "15.12.26", cat: "Extras", desc: "Gasolina (Tarjeta)", prov: "Estación de Servicio", pago: "Transferencia", val: 10000, dest: "Extras" },
-              { fecha: "15.12.26", cat: "Cocina", desc: "Fact. J14B287902: 1 cubeta de huevos Tipo A (solo 1 de 2 en factura)", prov: "Ara", pago: "Efectivo", val: 14490, dest: "Cocina" }
+              { fecha: "15.12.26", cat: "Cocina", desc: "Fact. J14B287902: 1 cubeta de huevos Tipo A (solo 1 de 2 en factura)", prov: "Ara", pago: "Efectivo", val: 14490, dest: "Cocina" },
+              { fecha: "15.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 }
@@ -2161,7 +2162,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-15 15:52",
+    ultimaActualizacion: "2026-12-15 15:59",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
