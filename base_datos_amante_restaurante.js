@@ -2167,7 +2167,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-16 09:05",
+    ultimaActualizacion: "2026-12-16 09:15",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2200,7 +2200,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Limpia piso", stock: 2, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Papel higienico", stock: 4, min: 1, und: "paq" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Papel de lavamanos", stock: 1, min: 1, und: "paq" },
-      { cat: "Limpieza y aseo", prov: "ARA", nombre: "Desengrasante", stock: 2, min: 1, und: "und" },
+      { cat: "Limpieza y aseo", prov: "ARA", nombre: "Desengrasante", stock: 1, min: 1, und: "und" },
       { cat: "Salón Clientes", prov: "ARA", nombre: "Aji", stock: 2, min: 1, und: "und" },
       { cat: "Salón Clientes", prov: "Plásticos", nombre: "Palillos", stock: 2, min: 1, und: "caja" },
       { cat: "Salón Clientes", prov: "ARA", nombre: "Salero", stock: 12, min: 1, und: "und" },
