@@ -73,7 +73,7 @@
         { id: "ING-40", cat: "Tuberculos", nombre: "PATACON", ref: "FR PLATANO VERDE KL (Facturas 09/10, 12/10, 16/10: $1.950-$2.210/kg)", precio: 2100, cant: 1000, und: "GR", notas: "Promedio facturas Octubre: $2.100/kg ($2,10/g)" },
         { id: "ING-41", cat: "Tuberculos", nombre: "MONEDITAS DE PLATANO", ref: "FR PLATANO VERDE KL ($2.100/kg)", precio: 2100, cant: 1000, und: "GR", notas: "Chips / Moneditas de plátano ($2,10/g)" },
         { id: "ING-42", cat: "Bebidas", nombre: "PANELA", ref: "El Nevado 06/12: 6kg = $27.000 ($4.500/kg) | Popular 01/12: 6kg = $28.720", precio: 4500, cant: 1000, und: "GR", notas: "Bajó a $4.500/kg ($4,50/g) en El Nevado 06/12" },
-        { id: "ING-43", cat: "Bebidas", nombre: "ZUMO DE LIMON", ref: "LIMON TAHITI KL (Factura 14/10 9B-23956: $5.400/kg)", precio: 5400, cant: 1000, und: "ML", notas: "Bajó de $7.000/L a $5.400/L ($5,40/ml)" },
+        { id: "ING-43", cat: "Bebidas", nombre: "ZUMO DE LIMON", ref: "Pulpimorena (Actualizado 16/12/2026: $11.900/L)", precio: 11900, cant: 1000, und: "ML", notas: "Actualizado a $11.900/L ($11,90/ml) — 16/12/2026" },
         { id: "ING-44", cat: "Bebidas", nombre: "VASO DESECHABLE", ref: "Vaso plastico 12oz + Tapa (paquete x 50)", precio: 10000, cant: 50, und: "UND", notas: "Opcional empaque desechable ($200/u)" },
         { id: "ING-45", cat: "Bebidas", nombre: "PULPA DE FRUTA", ref: "Maracuyá SurAbastos 4kg = $5.400 ($1.350/kg) | Mora/Mango/Lulo", precio: 8500, cant: 1000, und: "GR", notas: "Referencia general pulpas y fruta natural ($8,50/g)" },
         { id: "ING-46", cat: "Bebidas", nombre: "AZUCAR", ref: "Azucar blanca / morena 1kg", precio: 4500, cant: 1000, und: "GR", notas: "Referencia endulzante ($4,50/g)" },
@@ -2176,7 +2176,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-16 15:28",
+    ultimaActualizacion: "2026-12-16 15:31",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
