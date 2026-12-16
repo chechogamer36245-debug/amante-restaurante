@@ -1041,7 +1041,7 @@
               ejecValText: "13 Platos (1 Ejec + 12 Esp)",
               ejecSub: "$265.000 COP ($25k Ejec + $240k Esp) + $25k empaques + $51k adic/postres/café",
               foodCostPct: 36.96,
-              foodCostSub: "$881.079 COP en compras de cocina ($854.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
+              foodCostSub: "$888.079 COP en compras de cocina ($861.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
               laborCostPct: 26.99,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 14 $260k + Mar 15 $230k • Labor Cost 26.99%)",
               utilidad: 594051,
@@ -1064,9 +1064,9 @@
               empaques: 25000,
               ajustes: 51000,
               ajustesDetalle: "Adiciones ($21.000) + Postres ($12.000) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 881079,
+              costoMateriaPrima: 888079,
               foodCostPct: 36.96,
-              alimentosCocina: 854079,
+              alimentosCocina: 861079,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15: Barcino ($130.6k), Nevado ($177.5k), Che Criollo ($31.1k), Farduss ($27.1k), Ara ($14.5k)",
               bebidas: 27000,
               bebidasDetalle: "Lun 14 ($11k) + Mar 15 ($11k) + Mié 16 Agua ($5k)",
@@ -1107,7 +1107,9 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Fact. PUVE16694: Ala 10.98kg ($76.86k), Costilla ($42.7k), Lomo ($33.81k), Hígado ($31.255k), Tocino ($14.28k), Hueso ($3.075k)", prov: "El Barcino", pago: "Crédito", val: 201980, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Extras", desc: "Fact. C12-184647: 2x Mentas Chao Fresa x100 ($16.600) — Mastercard Débito", prov: "Cigarrería La Rosa", pago: "Transferencia", val: 16600, dest: "Atención" },
               { fecha: "16.12.26", cat: "Extras", desc: "Encendedor eléctrico", prov: "Varios", pago: "Efectivo", val: 12000, dest: "Extras" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1572,7 +1574,7 @@
               ejecValText: "13 Platos (1 Ejec + 12 Esp)",
               ejecSub: "$265.000 COP ($25k Ejec + $240k Esp) + $25k empaques + $51k adic/postres/café",
               foodCostPct: 36.96,
-              foodCostSub: "$881.079 COP en compras de cocina ($854.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
+              foodCostSub: "$888.079 COP en compras de cocina ($861.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
               laborCostPct: 26.99,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 14 $260k + Mar 15 $230k • Labor Cost 26.99%)",
               utilidad: 594051,
@@ -1595,9 +1597,9 @@
               empaques: 25000,
               ajustes: 51000,
               ajustesDetalle: "Adiciones ($21.000) + Postres ($12.000) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 881079,
+              costoMateriaPrima: 888079,
               foodCostPct: 36.96,
-              alimentosCocina: 854079,
+              alimentosCocina: 861079,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15: Barcino ($130.6k), Nevado ($177.5k), Che Criollo ($31.1k), Farduss ($27.1k), Ara ($14.5k)",
               bebidas: 27000,
               bebidasDetalle: "Lun 14 ($11k) + Mar 15 ($11k) + Mié 16 Agua ($5k)",
@@ -1638,7 +1640,9 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Fact. PUVE16694: Ala 10.98kg ($76.86k), Costilla ($42.7k), Lomo ($33.81k), Hígado ($31.255k), Tocino ($14.28k), Hueso ($3.075k)", prov: "El Barcino", pago: "Crédito", val: 201980, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Extras", desc: "Fact. C12-184647: 2x Mentas Chao Fresa x100 ($16.600) — Mastercard Débito", prov: "Cigarrería La Rosa", pago: "Transferencia", val: 16600, dest: "Atención" },
               { fecha: "16.12.26", cat: "Extras", desc: "Encendedor eléctrico", prov: "Varios", pago: "Efectivo", val: 12000, dest: "Extras" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2083,7 +2087,7 @@
               ejecValText: "13 Platos (1 Ejec + 12 Esp)",
               ejecSub: "$265.000 COP ($25k Ejec + $240k Esp) + $25k empaques + $51k adic/postres/café",
               foodCostPct: 36.96,
-              foodCostSub: "$881.079 COP en compras de cocina ($854.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
+              foodCostSub: "$888.079 COP en compras de cocina ($861.1k) y bebidas ($27.0k) — incluye mercado Mié 16",
               laborCostPct: 26.99,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 14 $260k + Mar 15 $230k • Labor Cost 26.99%)",
               utilidad: 594051,
@@ -2106,9 +2110,9 @@
               empaques: 25000,
               ajustes: 51000,
               ajustesDetalle: "Adiciones ($21.000) + Postres ($12.000) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 881079,
+              costoMateriaPrima: 888079,
               foodCostPct: 36.96,
-              alimentosCocina: 854079,
+              alimentosCocina: 861079,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15: Barcino ($130.6k), Nevado ($177.5k), Che Criollo ($31.1k), Farduss ($27.1k), Ara ($14.5k)",
               bebidas: 27000,
               bebidasDetalle: "Lun 14 ($11k) + Mar 15 ($11k) + Mié 16 Agua ($5k)",
@@ -2149,7 +2153,9 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Fact. PUVE16694: Ala 10.98kg ($76.86k), Costilla ($42.7k), Lomo ($33.81k), Hígado ($31.255k), Tocino ($14.28k), Hueso ($3.075k)", prov: "El Barcino", pago: "Crédito", val: 201980, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Extras", desc: "Fact. C12-184647: 2x Mentas Chao Fresa x100 ($16.600) — Mastercard Débito", prov: "Cigarrería La Rosa", pago: "Transferencia", val: 16600, dest: "Atención" },
               { fecha: "16.12.26", cat: "Extras", desc: "Encendedor eléctrico", prov: "Varios", pago: "Efectivo", val: 12000, dest: "Extras" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
+              { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2170,7 +2176,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-16 11:06",
+    ultimaActualizacion: "2026-12-16 11:08",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
