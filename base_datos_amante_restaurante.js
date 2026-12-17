@@ -1020,11 +1020,11 @@
             bannerNomina: `<strong>📊 Análisis Real de Nómina Semana 2 (Contraste Jueves vs Viernes/Sábado):</strong><br>El <strong>Viernes 16 (43 platos • $640.000)</strong> y el <strong>Sábado 17 (38 platos • $562.000, con ingreso de Brayan y turno corto de Karen de 3h)</strong> lograron bajar el Labor Cost al <strong>40.6% y 40.9%</strong> respectivamente, impulsados por los <strong>11 Platos Especiales ($220.000 COP)</strong>. Sin embargo, el <strong>Jueves 15 (21 platos • $284.500)</strong> la nómina subió a $290.000 (101.9% de la venta).`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.75M)",
+            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
             subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
             cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
             resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Jue 17 Dic)",
-            superavitBadge: "Superávit Operativo Sem 3: +$1.754.747 COP (+44.67%)",
+            superavitBadge: "Superávit Operativo Sem 3: +$1.739.747 COP (+44.29%)",
             margenBrutoBadge: "Labor Cost: 25.71% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $4.119.250 COP",
             badgePico: "Mié 16 Dic • 72 Platos ($1.085.5k)",
@@ -1040,12 +1040,12 @@
               ejecLabel: "Ejecutivos (5) & Especiales (35)",
               ejecValText: "40 Platos (5 Ejec + 35 Esp)",
               ejecSub: "$827.000 COP ($127k Ejec + $700k Esp) + $91k empaques + $61k adic/postres/café",
-              foodCostPct: 26.68,
-              foodCostSub: "$1.048.253 COP en compras de cocina ($950.8k) y bebidas ($97.5k)",
+              foodCostPct: 27.07,
+              foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1754747,
-              utilidadSub: "+44.67% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1739747,
+              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -1064,14 +1064,14 @@
               empaques: 91000,
               ajustes: 61000,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($15.000) + Café Neto ($15.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 1048253,
-              foodCostPct: 26.68,
-              alimentosCocina: 950753,
+              costoMateriaPrima: 1063253,
+              foodCostPct: 27.07,
+              alimentosCocina: 965753,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16 ($212.1k) + Jue 17: Farduss ($66.5k + $13.2k), Aguacate ($10k)",
               bebidas: 97500,
               bebidasDetalle: "Agua Lun–Jue ($38k) + Pulpimorena 5L limón ($59.5k)",
-              utilidadBruta: 2880247,
-              margenBrutoPct: 73.32,
+              utilidadBruta: 2865247,
+              margenBrutoPct: 72.93,
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
@@ -1079,8 +1079,8 @@
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1754747,
-              margenNetoPct: 44.67
+              utilidadNeta: 1739747,
+              margenNetoPct: 44.29
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -1117,7 +1117,8 @@
               { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" }
+              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1125,7 +1126,7 @@
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 26.68% ($1.048.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.754.747 COP (+44.67%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 26 al 31 Octubre (Cierre Completo • 215 Platos en 6 Días)",
@@ -1563,11 +1564,11 @@
             bannerNomina: `<strong>🏆 Cierre Exitoso de la Semana 2 de Noviembre (245 Platos • Récord Sábado 61 Platos • +$546k Netos):</strong><br>La Semana 2 cerró sus 6 jornadas operativas con <strong>245 almuerzos servidos</strong> (promedio de 40.8 platos/día, superando en +39 platos a la Semana 1), coronada por el <strong>récord de noviembre el sábado 14 de noviembre con 61 platos</strong> ($925.000 en comandas y $958.000 en caja). El Labor Cost del sábado bajó al <strong>27.0%</strong> ($250.000 COP).`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.75M)",
+            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
             subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
             cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
             resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Jue 17 Dic)",
-            superavitBadge: "Superávit Operativo Sem 3: +$1.754.747 COP (+44.67%)",
+            superavitBadge: "Superávit Operativo Sem 3: +$1.739.747 COP (+44.29%)",
             margenBrutoBadge: "Labor Cost: 25.71% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $4.119.250 COP",
             badgePico: "Mié 16 Dic • 72 Platos ($1.085.5k)",
@@ -1583,12 +1584,12 @@
               ejecLabel: "Ejecutivos (5) & Especiales (35)",
               ejecValText: "40 Platos (5 Ejec + 35 Esp)",
               ejecSub: "$827.000 COP ($127k Ejec + $700k Esp) + $91k empaques + $61k adic/postres/café",
-              foodCostPct: 26.68,
-              foodCostSub: "$1.048.253 COP en compras de cocina ($950.8k) y bebidas ($97.5k)",
+              foodCostPct: 27.07,
+              foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1754747,
-              utilidadSub: "+44.67% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1739747,
+              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -1607,14 +1608,14 @@
               empaques: 91000,
               ajustes: 61000,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($15.000) + Café Neto ($15.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 1048253,
-              foodCostPct: 26.68,
-              alimentosCocina: 950753,
+              costoMateriaPrima: 1063253,
+              foodCostPct: 27.07,
+              alimentosCocina: 965753,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16 ($212.1k) + Jue 17: Farduss ($66.5k + $13.2k), Aguacate ($10k)",
               bebidas: 97500,
               bebidasDetalle: "Agua Lun–Jue ($38k) + Pulpimorena 5L limón ($59.5k)",
-              utilidadBruta: 2880247,
-              margenBrutoPct: 73.32,
+              utilidadBruta: 2865247,
+              margenBrutoPct: 72.93,
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
@@ -1622,8 +1623,8 @@
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1754747,
-              margenNetoPct: 44.67
+              utilidadNeta: 1739747,
+              margenNetoPct: 44.29
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -1660,7 +1661,8 @@
               { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" }
+              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1668,7 +1670,7 @@
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 26.68% ($1.048.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.754.747 COP (+44.67%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 22 al 30 Noviembre (Cierre de Mes • 7 Jornadas • Récord Histórico)",
@@ -2086,11 +2088,11 @@
             bannerNomina: `<strong>🔥 SEMANA 2 DICIEMBRE CERRADA (07–13 Dic • 5 Jornadas • 285 Platos • $4.260.000 Ventas):</strong><br>Food Cost 31.54% ($1.343.715), Labor Cost 27.00% ($1.150.000), Aseo ($246.300), Extras ($296.130) → <strong>Utilidad operativa +$1.223.855 COP (+28.73%)</strong>.`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.75M)",
+            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
             subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
             cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
             resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Jue 17 Dic)",
-            superavitBadge: "Superávit Operativo Sem 3: +$1.754.747 COP (+44.67%)",
+            superavitBadge: "Superávit Operativo Sem 3: +$1.739.747 COP (+44.29%)",
             margenBrutoBadge: "Labor Cost: 25.71% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $4.119.250 COP",
             badgePico: "Mié 16 Dic • 72 Platos ($1.085.5k)",
@@ -2106,12 +2108,12 @@
               ejecLabel: "Ejecutivos (5) & Especiales (35)",
               ejecValText: "40 Platos (5 Ejec + 35 Esp)",
               ejecSub: "$827.000 COP ($127k Ejec + $700k Esp) + $91k empaques + $61k adic/postres/café",
-              foodCostPct: 26.68,
-              foodCostSub: "$1.048.253 COP en compras de cocina ($950.8k) y bebidas ($97.5k)",
+              foodCostPct: 27.07,
+              foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1754747,
-              utilidadSub: "+44.67% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1739747,
+              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -2130,14 +2132,14 @@
               empaques: 91000,
               ajustes: 61000,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($15.000) + Café Neto ($15.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 1048253,
-              foodCostPct: 26.68,
-              alimentosCocina: 950753,
+              costoMateriaPrima: 1063253,
+              foodCostPct: 27.07,
+              alimentosCocina: 965753,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16 ($212.1k) + Jue 17: Farduss ($66.5k + $13.2k), Aguacate ($10k)",
               bebidas: 97500,
               bebidasDetalle: "Agua Lun–Jue ($38k) + Pulpimorena 5L limón ($59.5k)",
-              utilidadBruta: 2880247,
-              margenBrutoPct: 73.32,
+              utilidadBruta: 2865247,
+              margenBrutoPct: 72.93,
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
@@ -2145,8 +2147,8 @@
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1754747,
-              margenNetoPct: 44.67
+              utilidadNeta: 1739747,
+              margenNetoPct: 44.29
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -2183,7 +2185,8 @@
               { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" }
+              { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2191,7 +2194,7 @@
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 26.68% ($1.048.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.754.747 COP (+44.67%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
           }
         }
       }
@@ -2206,7 +2209,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-17 15:48",
+    ultimaActualizacion: "2026-12-17 16:56",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
