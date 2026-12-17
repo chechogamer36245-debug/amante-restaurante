@@ -1119,7 +1119,7 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
               { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Transferencia", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1664,7 +1664,7 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
               { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Transferencia", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2189,7 +2189,7 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
               { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
-              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Transferencia", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
