@@ -1044,8 +1044,8 @@
               foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1739747,
-              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1645147,
+              utilidadSub: "+41.88% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -1075,12 +1075,12 @@
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
-              aseo: 10400,
-              aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
+              aseo: 105000,
+              aseoDetalle: "Mié 16 Ara ($10.400) + Jue 17 Plásticos y Desechables ($94.600)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1739747,
-              margenNetoPct: 44.29
+              utilidadNeta: 1645147,
+              margenNetoPct: 41.88
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -1118,7 +1118,8 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1588,8 +1589,8 @@
               foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1739747,
-              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1645147,
+              utilidadSub: "+41.88% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -1619,12 +1620,12 @@
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
-              aseo: 10400,
-              aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
+              aseo: 105000,
+              aseoDetalle: "Mié 16 Ara ($10.400) + Jue 17 Plásticos y Desechables ($94.600)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1739747,
-              margenNetoPct: 44.29
+              utilidadNeta: 1645147,
+              margenNetoPct: 41.88
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -1662,7 +1663,8 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2112,8 +2114,8 @@
               foodCostSub: "$1.063.253 COP en compras de cocina ($965.8k) y bebidas ($97.5k)",
               laborCostPct: 25.71,
               laborCostSub: "$1.010.000 COP en 4 jornadas (Lun $260k + Mar $230k + Mié $260k + Jue $260k)",
-              utilidad: 1739747,
-              utilidadSub: "+44.29% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
+              utilidad: 1645147,
+              utilidadSub: "+41.88% utilidad operativa (tras compras, ventas y nómina Lun–Jue; antes de fijos)",
               liquidez: 4119250,
               liquidezSub: "Efectivo ($2.596.250) + Transferencias ($1.523.000) según Registro Dinero",
               capex: 2703670,
@@ -2143,12 +2145,12 @@
               nomina: 1010000,
               laborCostPct: 25.71,
               nominaDetalle: "4 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k) + Jue 17 ($260k)",
-              aseo: 10400,
-              aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
+              aseo: 105000,
+              aseoDetalle: "Mié 16 Ara ($10.400) + Jue 17 Plásticos y Desechables ($94.600)",
               extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($56.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
-              utilidadNeta: 1739747,
-              margenNetoPct: 44.29
+              utilidadNeta: 1645147,
+              margenNetoPct: 41.88
             },
             ventasDiarias: [
               { fecha: "14.12.26", dia: "Lunes", corr: 57, vCorr: 721500, ejec: 1, vEjec: 25000, esp: 7, vEsp: 140000, emp: 6000, adic: 33000, efec: 665500, transf: 287000, total: 925500, platos: 65, mix: "57 Corr + 1 Ejec + 7 Esp", mixBadge: "badge-good" },
@@ -2186,7 +2188,8 @@
               { fecha: "17.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 10000, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 8FVE-37732: 3 Batavias ($6.9k), Plátano 1.2kg ($3.6k), Zanahoria 1.4kg ($2.66k)", prov: "Farduss", pago: "Efectivo", val: 13160, dest: "Cocina" },
               { fecha: "17.12.26", cat: "Bebidas", desc: "2 botellones de agua", prov: "Agua", pago: "Efectivo", val: 11000, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "1 cubeta de huevos", prov: "Ara", pago: "Transferencia", val: 15000, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Aseo", desc: "50 Empaques J1 ($25k), 3 paq. Cubiertos x100 c/u ($14.4k), 3 L-1 ($7.2k), 2 Popular x60 ($18k), 2 Bolsas 10kg ($13k), 2 Bolsas 2kg ($6k), 2 Bolsas jugo ($5k), Domicilio ($6k)", prov: "Plásticos y Desechables", pago: "Efectivo", val: 94600, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2209,7 +2212,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-17 16:56",
+    ultimaActualizacion: "2026-12-17 18:05",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2224,14 +2227,14 @@ const AMANTE_RESTAURANTE_DB = {
       { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
     ],
     inventarioInsumosBase: [
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 21, min: 20, und: "und" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 71, min: 20, und: "und" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Aluminios", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Sopera Hicopor 16onz", stock: 3, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 10kgr", stock: 1, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 2kgr", stock: 1, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 10kgr", stock: 3, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 2kgr", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de kilo", stock: 3, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsas de jugos", stock: 1, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Trio de cubiertos plasticos", stock: 0, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsas de jugos", stock: 3, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Trio de cubiertos plasticos", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 2, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Servilletas", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de basura", stock: 1, min: 1, und: "paq" },
