@@ -1077,7 +1077,7 @@
               nominaDetalle: "3 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k)",
               aseo: 10400,
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
-              extras: 89100,
+              extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($40.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
               utilidadNeta: 1103921,
               margenNetoPct: 38.05
@@ -1112,7 +1112,8 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1614,7 +1615,7 @@
               nominaDetalle: "3 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k)",
               aseo: 10400,
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
-              extras: 89100,
+              extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($40.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
               utilidadNeta: 1103921,
               margenNetoPct: 38.05
@@ -1649,7 +1650,8 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2131,7 +2133,7 @@
               nominaDetalle: "3 jornadas: Lun 14 ($260k) + Mar 15 ($230k) + Mié 16 ($260k)",
               aseo: 10400,
               aseoDetalle: "Mié 16 Ara: Desengrasante + Lavaloza ($10.400)",
-              extras: 89100,
+              extras: 105100,
               extrasDetalle: "Chantel ($10k) + Dollarcity ($40.5k) + Gasolina ($10k) + La Rosa Mentas ($16.6k) + Encendedor ($12k)",
               utilidadNeta: 1103921,
               margenNetoPct: 38.05
@@ -2166,7 +2168,8 @@
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
-              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" },
+              { fecha: "17.12.26", cat: "Extras", desc: "Fact. F9I1-1111887 (Ipanema): Tablero espuma borrado en seco ($16k)", prov: "Dollarcity", pago: "Efectivo", val: 16000, dest: "Extras" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2188,7 +2191,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-17 08:06",
+    ultimaActualizacion: "2026-12-17 10:33",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
