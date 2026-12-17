@@ -1041,7 +1041,7 @@
               ejecValText: "30 Platos (4 Ejec + 26 Esp)",
               ejecSub: "$621.000 COP ($101k Ejec + $520k Esp) + $51k empaques + $56.5k adic/postres/café",
               foodCostPct: 32.66,
-              foodCostSub: "$947.579 COP en compras de cocina ($861.1k) y bebidas ($86.5k)",
+              foodCostSub: "$1.014.093 COP en compras de cocina ($927.6k) y bebidas ($86.5k) — incluye Farduss Jue 17",
               laborCostPct: 25.85,
               laborCostSub: "$750.000 COP en 3 jornadas (Lun $260k + Mar $230k + Mié $260k • Labor Cost 25.85%)",
               utilidad: 1103921,
@@ -1064,9 +1064,9 @@
               empaques: 51000,
               ajustes: 56500,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($13.500) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 947579,
+              costoMateriaPrima: 1014093,
               foodCostPct: 32.66,
-              alimentosCocina: 861079,
+              alimentosCocina: 927593,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16: Barcino ($202.0k), Ara ($3.2k), Aguacate ($5k), Plátanos ($2k)",
               bebidas: 86500,
               bebidasDetalle: "Agua Lun–Mié ($27k) + Pulpimorena 5L limón ($59.5k)",
@@ -1111,7 +1111,8 @@
               { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -1577,7 +1578,7 @@
               ejecValText: "30 Platos (4 Ejec + 26 Esp)",
               ejecSub: "$621.000 COP ($101k Ejec + $520k Esp) + $51k empaques + $56.5k adic/postres/café",
               foodCostPct: 32.66,
-              foodCostSub: "$947.579 COP en compras de cocina ($861.1k) y bebidas ($86.5k)",
+              foodCostSub: "$1.014.093 COP en compras de cocina ($927.6k) y bebidas ($86.5k) — incluye Farduss Jue 17",
               laborCostPct: 25.85,
               laborCostSub: "$750.000 COP en 3 jornadas (Lun $260k + Mar $230k + Mié $260k • Labor Cost 25.85%)",
               utilidad: 1103921,
@@ -1600,9 +1601,9 @@
               empaques: 51000,
               ajustes: 56500,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($13.500) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 947579,
+              costoMateriaPrima: 1014093,
               foodCostPct: 32.66,
-              alimentosCocina: 861079,
+              alimentosCocina: 927593,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16: Barcino ($202.0k), Ara ($3.2k), Aguacate ($5k), Plátanos ($2k)",
               bebidas: 86500,
               bebidasDetalle: "Agua Lun–Mié ($27k) + Pulpimorena 5L limón ($59.5k)",
@@ -1647,7 +1648,8 @@
               { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2093,7 +2095,7 @@
               ejecValText: "30 Platos (4 Ejec + 26 Esp)",
               ejecSub: "$621.000 COP ($101k Ejec + $520k Esp) + $51k empaques + $56.5k adic/postres/café",
               foodCostPct: 32.66,
-              foodCostSub: "$947.579 COP en compras de cocina ($861.1k) y bebidas ($86.5k)",
+              foodCostSub: "$1.014.093 COP en compras de cocina ($927.6k) y bebidas ($86.5k) — incluye Farduss Jue 17",
               laborCostPct: 25.85,
               laborCostSub: "$750.000 COP en 3 jornadas (Lun $260k + Mar $230k + Mié $260k • Labor Cost 25.85%)",
               utilidad: 1103921,
@@ -2116,9 +2118,9 @@
               empaques: 51000,
               ajustes: 56500,
               ajustesDetalle: "Adiciones ($25.000) + Postres ($13.500) + Café Neto ($12.000) + Bolsa Café ($6.000) registrados en Notion",
-              costoMateriaPrima: 947579,
+              costoMateriaPrima: 1014093,
               foodCostPct: 32.66,
-              alimentosCocina: 861079,
+              alimentosCocina: 927593,
               alimentosCocinaDetalle: "Lun 14 ($268.2k) + Mar 15 ($380.8k) + Mié 16: Barcino ($202.0k), Ara ($3.2k), Aguacate ($5k), Plátanos ($2k)",
               bebidas: 86500,
               bebidasDetalle: "Agua Lun–Mié ($27k) + Pulpimorena 5L limón ($59.5k)",
@@ -2163,7 +2165,8 @@
               { fecha: "16.12.26", cat: "Bebidas", desc: "Botellón de agua 18.5L", prov: "Agua", pago: "Efectivo", val: 5000, dest: "Bebidas" },
               { fecha: "16.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
               { fecha: "16.12.26", cat: "Cocina", desc: "4 plátanos maduros", prov: "Calle", pago: "Efectivo", val: 2000, dest: "Cocina" },
-              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" }
+              { fecha: "16.12.26", cat: "Bebidas", desc: "5 L de zumo de limón ($11.900/L)", prov: "Pulpimorena", pago: "Transferencia", val: 59500, dest: "Bebidas" },
+              { fecha: "17.12.26", cat: "Cocina", desc: "Fact. 6FVE-33708: Arroz Florhuila x @ ($47.3k), Aguacate ($5.44k), Arveja ($3.6k), 2 Batavias ($4.6k), Habichuela ($2.574k), Refisal 1kg ($3k)", prov: "Farduss", pago: "Efectivo", val: 66514, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2185,7 +2188,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-17 07:30",
+    ultimaActualizacion: "2026-12-17 08:06",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
