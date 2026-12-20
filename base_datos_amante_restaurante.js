@@ -1033,7 +1033,7 @@
             liquidezTotal: 6203250,
             kpi: {
               ventas: 5964500,
-              ventasSub: "272 almuerzos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+              ventasSub: "412 almuerzos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
               corrPlatos: 350,
               corrSub: "$4.452.500 COP en 350 Corrientazos (74.6% de ventas • prom. $12.721 c/u)",
               ejecPlatos: 62,
@@ -1589,7 +1589,7 @@
             liquidezTotal: 6203250,
             kpi: {
               ventas: 5964500,
-              ventasSub: "272 almuerzos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+              ventasSub: "412 almuerzos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
               corrPlatos: 350,
               corrSub: "$4.452.500 COP en 350 Corrientazos (74.6% de ventas • prom. $12.721 c/u)",
               ejecPlatos: 62,
@@ -2125,7 +2125,7 @@
             liquidezTotal: 6203250,
             kpi: {
               ventas: 5964500,
-              ventasSub: "272 almuerzos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+              ventasSub: "412 almuerzos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
               corrPlatos: 350,
               corrSub: "$4.452.500 COP en 350 Corrientazos (74.6% de ventas • prom. $12.721 c/u)",
               ejecPlatos: 62,
