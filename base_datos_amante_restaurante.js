@@ -1136,9 +1136,11 @@
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "15.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
-              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
+              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.423.504 COP (+40.63%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 26 al 31 Octubre (Cierre Completo • 215 Platos en 6 Días)",
@@ -1692,9 +1694,11 @@
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "15.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
-              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
+              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.423.504 COP (+40.63%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 22 al 30 Noviembre (Cierre de Mes • 7 Jornadas • Récord Histórico)",
@@ -2228,9 +2232,11 @@
               { fecha: "14.12.26", dia: "Lunes", equipo: "Fabio ($90k, 8h), Jeydy ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "15.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "16.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
-              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
+              { fecha: "17.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
+              { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–20 Dic • 4 Jornadas • 272 Platos • $3.928.500 Ventas):</strong><br>Food Cost 27.07% ($1.063.253), Labor Cost 25.71% ($1.010.000), Aseo ($10.400), Extras ($105.100) → <strong>Utilidad operativa +$1.739.747 COP (+44.29%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.423.504 COP (+40.63%)</strong>.`
           }
         }
       }
@@ -2245,7 +2251,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-19 21:10",
+    ultimaActualizacion: "2026-12-19 21:35",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
