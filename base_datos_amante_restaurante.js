@@ -2266,7 +2266,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-19 22:05",
+    ultimaActualizacion: "2026-12-19 22:11",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2282,7 +2282,7 @@ const AMANTE_RESTAURANTE_DB = {
     ],
     inventarioInsumosBase: [
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 71, min: 20, und: "und" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Aluminios", stock: 1, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Aluminios", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Sopera Hicopor 16onz", stock: 7, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 10kgr", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 2kgr", stock: 3, min: 1, und: "paq" },
