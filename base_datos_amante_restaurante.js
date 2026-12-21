@@ -2327,7 +2327,7 @@
               { fecha: "21.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 6000, dest: "Cocina" },
               { fecha: "21.12.26", cat: "Bebidas", desc: "3 botellones de agua", prov: "Agua", pago: "Efectivo", val: 17000, dest: "Bebidas" }
             ],
-            nomina: [
+            nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 }
             ],
             bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 1 Jornada • 56 Platos • $900.000 Ventas):</strong><br>Food Cost 43.09% ($387.835 incl. mercado inicial), Labor Cost 28.89% ($260.000) → <strong>Utilidad operativa +$252.165 COP (+28.02%)</strong>.`
@@ -2345,7 +2345,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-21 15:56",
+    ultimaActualizacion: "2026-12-21 17:25",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
