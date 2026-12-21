@@ -1020,10 +1020,10 @@
             bannerNomina: `<strong>📊 Análisis Real de Nómina Semana 2 (Contraste Jueves vs Viernes/Sábado):</strong><br>El <strong>Viernes 16 (43 platos • $640.000)</strong> y el <strong>Sábado 17 (38 platos • $562.000, con ingreso de Brayan y turno corto de Karen de 3h)</strong> lograron bajar el Labor Cost al <strong>40.6% y 40.9%</strong> respectivamente, impulsados por los <strong>11 Platos Especiales ($220.000 COP)</strong>. Sin embargo, el <strong>Jueves 15 (21 platos • $284.500)</strong> la nómina subió a $290.000 (101.9% de la venta).`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
-            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
-            cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
-            resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+            nombreSemana: "Semana 3: 14 al 19 Diciembre (Cierre Completo • 412 Platos • +$2.27M)",
+            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Sábado 19 de Diciembre • 6 Jornadas)",
+            cierre: "19.12.2026 • 22:05 (Cierre Completo Semana 3: Lun 14 – Sáb 19 Ventas, Dinero, Nómina y Compras)",
+            resumenPlatos: "412 Almuerzos servidos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
             superavitBadge: "Superávit Operativo Sem 3: +$2.273.464 COP (+38.12%)",
             margenBrutoBadge: "Labor Cost: 25.65% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $6.203.250 COP",
@@ -1145,7 +1145,7 @@
               { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 26 al 31 Octubre (Cierre Completo • 215 Platos en 6 Días)",
@@ -1583,10 +1583,10 @@
             bannerNomina: `<strong>🏆 Cierre Exitoso de la Semana 2 de Noviembre (245 Platos • Récord Sábado 61 Platos • +$546k Netos):</strong><br>La Semana 2 cerró sus 6 jornadas operativas con <strong>245 almuerzos servidos</strong> (promedio de 40.8 platos/día, superando en +39 platos a la Semana 1), coronada por el <strong>récord de noviembre el sábado 14 de noviembre con 61 platos</strong> ($925.000 en comandas y $958.000 en caja). El Labor Cost del sábado bajó al <strong>27.0%</strong> ($250.000 COP).`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
-            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
-            cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
-            resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+            nombreSemana: "Semana 3: 14 al 19 Diciembre (Cierre Completo • 412 Platos • +$2.27M)",
+            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Sábado 19 de Diciembre • 6 Jornadas)",
+            cierre: "19.12.2026 • 22:05 (Cierre Completo Semana 3: Lun 14 – Sáb 19 Ventas, Dinero, Nómina y Compras)",
+            resumenPlatos: "412 Almuerzos servidos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
             superavitBadge: "Superávit Operativo Sem 3: +$2.273.464 COP (+38.12%)",
             margenBrutoBadge: "Labor Cost: 25.65% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $6.203.250 COP",
@@ -1708,7 +1708,7 @@
               { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
             nombreSemana: "Semana 4: 22 al 30 Noviembre (Cierre de Mes • 7 Jornadas • Récord Histórico)",
@@ -2126,10 +2126,10 @@
             bannerNomina: `<strong>🔥 SEMANA 2 DICIEMBRE CERRADA (07–13 Dic • 5 Jornadas • 285 Platos • $4.260.000 Ventas):</strong><br>Food Cost 31.54% ($1.343.715), Labor Cost 27.00% ($1.150.000), Aseo ($246.300), Extras ($296.130) → <strong>Utilidad operativa +$1.223.855 COP (+28.73%)</strong>.`
           },
           3: {
-            nombreSemana: "Semana 3: 14 al 20 Diciembre (En Curso • 272 Platos • +$1.74M)",
-            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Domingo 20 de Diciembre • 4 Jornadas)",
-            cierre: "17.12.2026 • 15:48 (Notion 100% sincronizado: Lun 14 – Jue 17 Ventas, Dinero, Nómina, Compras)",
-            resumenPlatos: "272 Almuerzos servidos en 4 jornadas (Lun 14 – Sáb 19 Dic)",
+            nombreSemana: "Semana 3: 14 al 19 Diciembre (Cierre Completo • 412 Platos • +$2.27M)",
+            subtituloSemana: "Semana 3 de Diciembre de 2026 (Lunes 14 al Sábado 19 de Diciembre • 6 Jornadas)",
+            cierre: "19.12.2026 • 22:05 (Cierre Completo Semana 3: Lun 14 – Sáb 19 Ventas, Dinero, Nómina y Compras)",
+            resumenPlatos: "412 Almuerzos servidos en 6 jornadas (Lun 14 – Sáb 19 Dic)",
             superavitBadge: "Superávit Operativo Sem 3: +$2.273.464 COP (+38.12%)",
             margenBrutoBadge: "Labor Cost: 25.65% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 3: $6.203.250 COP",
@@ -2251,7 +2251,82 @@
               { fecha: "18.12.26", dia: "Viernes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "19.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.06% ($1.792.896), Labor Cost 25.65% ($1.530.000), Aseo ($105.000), Extras ($113.100) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
+          },
+          4: {
+            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • Compras Lun 21)",
+            subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • En Curso)",
+            cierre: "21.12.2026 • 14:25 (Compras del Lun 21 sincronizadas desde Notion; ventas y nómina al cierre)",
+            resumenPlatos: "Jornada Lun 21 en curso (ventas y turnos se registran al cierre del día)",
+            superavitBadge: "Compras Sem 4 al momento: $387.835 COP",
+            margenBrutoBadge: "Cocina: $370.835 • Bebidas: $17.000",
+            liquidezBadge: "Pendiente cierre de caja Lun 21",
+            badgePico: "Semana 4 en curso (21–26 Dic)",
+            cajaFisica: 0,
+            bancosDigital: 0,
+            liquidezTotal: 0,
+            kpi: {
+              ventas: 0,
+              ventasSub: "Jornada Lun 21 Dic en curso (cierre al final del día)",
+              corrPlatos: 0,
+              corrSub: "Pendiente cierre de ventas en Notion",
+              ejecPlatos: 0,
+              ejecLabel: "Ejecutivos & Especiales",
+              ejecValText: "0 Platos",
+              ejecSub: "Pendiente cierre de ventas en Notion",
+              foodCostPct: 0,
+              foodCostSub: "$387.835 COP en compras acumuladas (Cocina $370.8k + Bebidas $17k)",
+              laborCostPct: 0,
+              laborCostSub: "Pendiente registro de turnos del Lun 21 Dic",
+              utilidad: -387835,
+              utilidadSub: "Compras iniciales de mercado Sem 4 (antes de ventas del Lun 21)",
+              liquidez: 0,
+              liquidezSub: "Pendiente Registro Dinero del Lun 21 Dic",
+              capex: 2703670,
+              capexSub: "Equipos y menaje 100% operativos"
+            },
+            pnl: {
+              ventas: 0,
+              efectivo: 0,
+              transf: 0,
+              corrVal: 0,
+              corrPlatos: 0,
+              ejecVal: 0,
+              ejecPlatos: 0,
+              espVal: 0,
+              espPlatos: 0,
+              empaques: 0,
+              ajustes: 0,
+              ajustesDetalle: "Pendiente cierre de ventas",
+              costoMateriaPrima: 387835,
+              foodCostPct: 0,
+              alimentosCocina: 370835,
+              alimentosCocinaDetalle: "Popular Dom 20 ($102.1k) + El Nevado ($41.4k) + El Barcino ($124.1k) + Alsur ($97.2k) + Aguacate ($6k)",
+              bebidas: 17000,
+              bebidasDetalle: "3 botellones de agua ($17.000)",
+              utilidadBruta: -387835,
+              margenBrutoPct: 0,
+              nomina: 0,
+              laborCostPct: 0,
+              nominaDetalle: "Pendiente cierre de turnos Lun 21 Dic",
+              aseo: 0,
+              aseoDetalle: "Sin compras de aseo en Sem 4 aún",
+              extras: 0,
+              extrasDetalle: "Sin extras en Sem 4 aún",
+              utilidadNeta: -387835,
+              margenNetoPct: 0
+            },
+            ventasDiarias: [],
+            compras: [
+              { fecha: "20.12.26", cat: "Cocina", desc: "Fact. GW334186: Arroz Florhuila ($44.99k), 5 Fríjol ($19.75k), Lenteja/Arveja/Garbanzo ($9.05k), Pastas ($16.2k), Sal 3kg ($8.05k), Finas hierbas/Color ($3.8k)", prov: "Popular", pago: "Efectivo", val: 102090, dest: "Cocina" },
+              { fecha: "21.12.26", cat: "Cocina", desc: "Recibo 0716: Tomate, zanahoria, cebolla blanca y tallo, papas (común, pastusa, criolla), 2 batavias, 10 plátanos verdes, cilantro y cimarrón", prov: "El Nevado", pago: "Efectivo", val: 41400, dest: "Cocina" },
+              { fecha: "21.12.26", cat: "Cocina", desc: "Fact. PUVE16973: Pulpa cerdo 1.94kg ($34.92k), Molida 2.225kg ($48.95k), Hueso rojo ($7.425k), Tocino ($4.2k), Pernil 2.865kg ($28.65k)", prov: "El Barcino", pago: "Crédito", val: 124145, dest: "Cocina" },
+              { fecha: "21.12.26", cat: "Cocina", desc: "Fact. FELC-4280: Crema leche 900g ($17.9k), Papa francesa 2.5kg ($16.5k), Syrope miel ($9.9k), Mayonesa ($9.8k), BBQ ($9.4k), 2 Miga pan ($7.6k), Mostaza ($6.5k), Tomate ($5.4k), Fécula ($5k), Leche ($4.2k) + Dom ($5k)", prov: "Alsur Salsamentaria", pago: "Transferencia", val: 97200, dest: "Cocina" },
+              { fecha: "21.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 6000, dest: "Cocina" },
+              { fecha: "21.12.26", cat: "Bebidas", desc: "3 botellones de agua", prov: "Agua", pago: "Efectivo", val: 17000, dest: "Bebidas" }
+            ],
+            nomina: [],
+            bannerNomina: `<strong>📌 SEMANA 4 DICIEMBRE EN CURSO (21–26 Dic):</strong><br>Compras iniciales registradas: <strong>$387.835 COP</strong> (Cocina $370.835 + Agua $17.000). Las ventas y turnos de hoy Lun 21 se sincronizan al cierre.`
           }
         }
       }
@@ -2266,7 +2341,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-21 14:16",
+    ultimaActualizacion: "2026-12-21 14:25",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
