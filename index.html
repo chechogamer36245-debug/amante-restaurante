@@ -3580,7 +3580,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-21 17:25",
+    ultimaActualizacion: "2026-12-21 17:35",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -3588,6 +3588,15 @@ const AMANTE_RESTAURANTE_DB = {
       lucasPos: 44700,
       agua: 18600,
       totalFijosMes: 1805300
+    },
+    fijosDiciembrePagados: {
+      renta: 900000,
+      luz: 731650,
+      gas: 228000,
+      claro: 50000,
+      agua: 30070,
+      marketing: 37500,
+      totalPagado: 1977220
     },
     retirosDuenoDic: [
       { fecha: "2026-12-14", concepto: "Retiro Sergio (Restaurante)", valor: 137000 },
@@ -4341,6 +4350,28 @@ if (typeof module !== "undefined" && module.exports) {
     const totalRetirosDueno = retirosList.reduce((acc, r) => acc + parseNum(r.valor), 0);
     const utilidadNetaReal = t.utilidad - fijosAplicados;
     const saldoTrasRetiros = utilidadNetaReal - totalRetirosDueno;
+
+    // Dinero disponible real (Efectivo vs Transferencias) descontando compras pagadas, nómina, fijos pagados y retiros de Sergio
+    let compEfec = 0, compTransf = 0, compCred = 0;
+    (period.compras || []).forEach((c) => {
+      const p = String(c.pago || '').toLowerCase();
+      if (p.includes('efectivo')) compEfec += parseNum(c.val);
+      else if (p.includes('crédito') || p.includes('credito')) compCred += parseNum(c.val);
+      else compTransf += parseNum(c.val);
+    });
+    const fijosPagadosDic = (ui.hoyMes === 'diciembre' && AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados)
+      ? parseNum(AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados.totalPagado)
+      : totalFijosMes;
+    const fijosEfecEst = (ui.hoyMes === 'diciembre' && AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados)
+      ? (parseNum(AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados.luz) + parseNum(AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados.gas) + parseNum(AMANTE_RESTAURANTE_DB.meta.fijosDiciembrePagados.renta))
+      : fijosPagadosDic;
+    const fijosTransfEst = Math.max(0, fijosPagadosDic - fijosEfecEst);
+    const efecCalc = t.efectivo - compEfec - t.nomina - fijosEfecEst - totalRetirosDueno;
+    const transfCalc = t.transf - compTransf - fijosTransfEst;
+    const aj = (state.ajusteCaja && state.ajusteCaja[ui.hoyMes]) ? state.ajusteCaja[ui.hoyMes] : null;
+    const efecDisponible = aj && typeof aj.efectivo === 'number' ? aj.efectivo : efecCalc;
+    const transfDisponible = aj && typeof aj.transf === 'number' ? aj.transf : transfCalc;
+    const totalDisponible = efecDisponible + transfDisponible;
     const margenNetoRealPct = t.ventas > 0 ? (utilidadNetaReal / t.ventas) * 100 : 0;
 
     return `
@@ -4356,6 +4387,29 @@ if (typeof module !== "undefined" && module.exports) {
           <div class="hero-value num ${t.utilidad >= 0 ? 'text-green' : 'text-red'}">${cop(t.utilidad)}</div>
           <div class="hero-sub num">
             ${t.dias} jornadas · ${t.platos} platos (${t.corr} Corr · ${t.esp} Esp · ${t.ejec} Ejec)
+          </div>
+        </div>
+
+        <div class="card card-pad">
+          <div class="row-between">
+            <div>
+              <div class="kpi-label">Dinero disponible actual · Caja + Bancos</div>
+              <div class="kpi-val num ${totalDisponible >= 0 ? 'text-green' : 'text-red'}" style="font-size:22px">${cop(totalDisponible)}</div>
+            </div>
+            <button class="pill pill-neutral" style="cursor:pointer;border:none" data-action="ajustar-caja">${aj ? 'Ajustado · Editar' : 'Ajustar saldo'}</button>
+          </div>
+          <div class="mt-12" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:10px;border-top:0.5px solid var(--border)">
+            <div>
+              <div style="font-size:11px;color:var(--text-secondary)">💵 Efectivo disponible</div>
+              <div class="num" style="font-weight:700;font-size:15px">${cop(efecDisponible)}</div>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--text-secondary)">🏦 Transferencias / Banco</div>
+              <div class="num" style="font-weight:700;font-size:15px">${cop(transfDisponible)}</div>
+            </div>
+          </div>
+          <div class="kpi-foot num mt-8">
+            Descuenta compras Efec/Transf (${copCompact(compEfec + compTransf)}), nómina (${copCompact(t.nomina)}), fijos (${copCompact(fijosPagadosDic)}) y retiros Sergio (${copCompact(totalRetirosDueno)})${compCred > 0 ? ` · Crédito por pagar: ${copCompact(compCred)}` : ''}
           </div>
         </div>
 
