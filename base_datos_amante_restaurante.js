@@ -2266,7 +2266,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-19 22:11",
+    ultimaActualizacion: "2026-12-21 14:15",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2281,7 +2281,7 @@ const AMANTE_RESTAURANTE_DB = {
       { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
     ],
     inventarioInsumosBase: [
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 71, min: 20, und: "und" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 15, min: 20, und: "und" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Aluminios", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Sopera Hicopor 16onz", stock: 7, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 10kgr", stock: 3, min: 1, und: "paq" },
@@ -2289,7 +2289,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de kilo", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsas de jugos", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Trio de cubiertos plasticos", stock: 3, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 2, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Servilletas", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de basura", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Papelería", nombre: "Cinta Papel", stock: 2, min: 1, und: "rollo" },
@@ -2304,7 +2304,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Salón Clientes", prov: "Plásticos", nombre: "Palillos", stock: 2, min: 1, und: "caja" },
       { cat: "Salón Clientes", prov: "ARA", nombre: "Salero", stock: 12, min: 1, und: "und" },
       { cat: "Salón Clientes", prov: "La Rosa", nombre: "Dulces", stock: 2, min: 1, und: "paq" },
-      { cat: "Cocina y Bebidas", prov: "Pulpimorena", nombre: "Zumo de limon", stock: 6, min: 1, und: "L" },
+      { cat: "Cocina y Bebidas", prov: "Pulpimorena", nombre: "Zumo de limon", stock: 2, min: 1, und: "L" },
       { cat: "Cocina y Bebidas", prov: "El Nevado / Popular", nombre: "Panela", stock: 3, min: 1, und: "kg" }
     ]
   },
