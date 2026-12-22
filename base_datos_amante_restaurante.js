@@ -2347,7 +2347,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-21 19:56",
+    ultimaActualizacion: "2026-12-21 22:35",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2366,6 +2366,7 @@ const AMANTE_RESTAURANTE_DB = {
       totalPagado: 1977220
     },
     retirosDuenoDic: [
+      { fecha: "2026-12-21", concepto: "Retiro / Pago dueño Sergio (Efectivo)", valor: 1000000 },
       { fecha: "2026-12-14", concepto: "Retiro Sergio (Restaurante)", valor: 137000 },
       { fecha: "2026-12-04", concepto: "Pago / Retiro Sergio", valor: 150000 },
       { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
