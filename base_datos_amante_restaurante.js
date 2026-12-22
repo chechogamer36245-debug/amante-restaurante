@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$305k)",
+            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$289k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 2 Jornadas)",
             cierre: "22.12.2026 • 16:17 (Lun 21 y Mar 22 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
             resumenPlatos: "115 Almuerzos servidos en 2 jornadas (Lun 21 – Mar 22 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$305.411 COP (+17.28%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$288.811 COP (+16.34%)",
             margenBrutoBadge: "Labor Cost: 27.73% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $1.769.000 COP",
             badgePico: "Lun 21 Dic • 56 Platos ($900k) | Mar 22 • 59 Platos ($867k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$767.139 COP (mercado para 3–4 días de la semana + carnes + café)",
               laborCostPct: 27.73,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 21 $260k + Mar 22 $230k)",
-              utilidad: 305411,
-              utilidadSub: "+17.28% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
+              utilidad: 288811,
+              utilidadSub: "+16.34% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
               liquidez: 1769000,
               liquidezSub: "Efectivo ($1.068.000) + Transferencias ($701.000) según Registro Dinero",
               capex: 2703670,
@@ -2311,10 +2311,10 @@
               nominaDetalle: "2 jornadas: Lun 21 ($260k) + Mar 22 ($230k)",
               aseo: 23870,
               aseoDetalle: "Mar 22 Ara: Desengrasante + Esponjas ($7.870) + Plásticos: 4 paq bolsas cubiertos ($16.000)",
-              extras: 180580,
-              extrasDetalle: "Lun 21 Surtitodo ($60.680) + MercadoLibre Maleta domicilio ($119.900)",
-              utilidadNeta: 305411,
-              margenNetoPct: 17.28
+              extras: 197180,
+              extrasDetalle: "Lun 21 Surtitodo ($60.680) + MercadoLibre Maleta domicilio ($119.900) + Mar 22 La Rosa Dulces ($16.600)",
+              utilidadNeta: 288811,
+              margenNetoPct: 16.34
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2334,13 +2334,14 @@
               { fecha: "22.12.26", cat: "Cocina", desc: "Recibos 0736 y 0737: Mercado grande verduras, papas, plátanos y acarreo (+ $884 4x1000 Nu Bre-B)", prov: "El Nevado", pago: "Transferencia", val: 221784, dest: "Cocina" },
               { fecha: "22.12.26", cat: "Aseo", desc: "Fact. J14A422280: 2 Desengrasante Agentex ($4.9k) + 3 Esponjas Esp Ace ($2.97k)", prov: "Ara", pago: "Transferencia", val: 7870, dest: "Higiene" },
               { fecha: "22.12.26", cat: "Bebidas", desc: "Media libra de café blend (250g)", prov: "Café", pago: "Efectivo", val: 20000, dest: "Bebidas" },
-              { fecha: "22.12.26", cat: "Aseo", desc: "4 paq bolsas para cubiertos (Porta Cubierto Bio — pagó Sergio, por reembolsar)", prov: "Plásticos", pago: "Efectivo", val: 16000, dest: "Empaques" }
+              { fecha: "22.12.26", cat: "Aseo", desc: "4 paq bolsas para cubiertos (Porta Cubierto Bio — pagó Sergio, por reembolsar)", prov: "Plásticos", pago: "Efectivo", val: 16000, dest: "Empaques" },
+              { fecha: "22.12.26", cat: "Extras", desc: "Fact. C11-461130: 2 paq dulces Mentas Chao Fresa x100", prov: "La Rosa", pago: "Transferencia", val: 16600, dest: "Salón Clientes" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "22.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 43.41% ($767.139 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$305.411 COP (+17.28%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 43.41% ($767.139 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$288.811 COP (+16.34%)</strong>.`
           }
         }
       }
@@ -2355,7 +2356,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-22 17:48",
+    ultimaActualizacion: "2026-12-22 18:15",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2402,7 +2403,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Salón Clientes", prov: "ARA", nombre: "Aji", stock: 2, min: 1, und: "und" },
       { cat: "Salón Clientes", prov: "Plásticos", nombre: "Palillos", stock: 2, min: 1, und: "caja" },
       { cat: "Salón Clientes", prov: "ARA", nombre: "Salero", stock: 12, min: 1, und: "und" },
-      { cat: "Salón Clientes", prov: "La Rosa", nombre: "Dulces", stock: 0, min: 1, und: "paq" },
+      { cat: "Salón Clientes", prov: "La Rosa", nombre: "Dulces", stock: 2, min: 1, und: "paq" },
       { cat: "Cocina y Bebidas", prov: "Pulpimorena", nombre: "Zumo de limon", stock: 2, min: 1, und: "L" },
       { cat: "Cocina y Bebidas", prov: "El Nevado / Popular", nombre: "Panela", stock: 1.5, min: 1, und: "kg" }
     ]
