@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 56 Platos • +$191k)",
+            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 56 Platos • +$72k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 1 Jornada)",
             cierre: "21.12.2026 • 15:55 (Lun 21 sincronizado 100%: Ventas, Dinero, Nómina y Compras)",
             resumenPlatos: "56 Almuerzos servidos en 1 jornada (Lun 21 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$191.485 COP (+21.28%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$71.585 COP (+7.95%)",
             margenBrutoBadge: "Labor Cost: 28.89% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $913.000 COP",
             badgePico: "Lun 21 Dic • 56 Platos ($900k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$387.835 COP (incluye mercado inicial para varios días de la semana)",
               laborCostPct: 28.89,
               laborCostSub: "$260.000 COP en 1 jornada (Lun 21: 5 colaboradores incl. Karen y Camila)",
-              utilidad: 191485,
-              utilidadSub: "+21.28% utilidad operativa (tras compras iniciales, ventas y nómina Lun 21)",
+              utilidad: 71585,
+              utilidadSub: "+7.95% utilidad operativa (tras compras iniciales, ventas y nómina Lun 21)",
               liquidez: 913000,
               liquidezSub: "Efectivo ($484.000) + Transferencias ($429.000) según Registro Dinero",
               capex: 2703670,
@@ -2311,10 +2311,10 @@
               nominaDetalle: "1 jornada: Lun 21 ($260k)",
               aseo: 0,
               aseoDetalle: "Sin compras de aseo en Sem 4 aún",
-              extras: 60680,
-              extrasDetalle: "Lun 21 Surtitodo: Regalo de Navidad ($60.680)",
-              utilidadNeta: 191485,
-              margenNetoPct: 21.28
+              extras: 180580,
+              extrasDetalle: "Lun 21 Surtitodo ($60.680) + MercadoLibre Maleta domicilio ($119.900)",
+              utilidadNeta: 71585,
+              margenNetoPct: 7.95
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" }
@@ -2326,12 +2326,13 @@
               { fecha: "21.12.26", cat: "Cocina", desc: "Fact. FELC-4280: Crema leche 900g ($17.9k), Papa francesa 2.5kg ($16.5k), Syrope miel ($9.9k), Mayonesa ($9.8k), BBQ ($9.4k), 2 Miga pan ($7.6k), Mostaza ($6.5k), Tomate ($5.4k), Fécula ($5k), Leche ($4.2k) + Dom ($5k)", prov: "Alsur Salsamentaria", pago: "Transferencia", val: 97200, dest: "Cocina" },
               { fecha: "21.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 6000, dest: "Cocina" },
               { fecha: "21.12.26", cat: "Bebidas", desc: "3 botellones de agua", prov: "Agua", pago: "Efectivo", val: 17000, dest: "Bebidas" },
-              { fecha: "21.12.26", cat: "Extras", desc: "Regalo de Navidad (Fact. Z47C 23606)", prov: "Surtitodo", pago: "Efectivo", val: 60680, dest: "Bienestar" }
+              { fecha: "21.12.26", cat: "Extras", desc: "Regalo de Navidad (Fact. Z47C 23606)", prov: "Surtitodo", pago: "Efectivo", val: 60680, dest: "Bienestar" },
+              { fecha: "21.12.26", cat: "Extras", desc: "Maleta de domicilio para el restaurante (T.Cred *2451 — 3 cuotas)", prov: "MercadoLibre", pago: "Crédito", val: 119900, dest: "Domicilios" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 1 Jornada • 56 Platos • $900.000 Ventas):</strong><br>Food Cost 43.09% ($387.835 incl. mercado inicial), Labor Cost 28.89% ($260.000) → <strong>Utilidad operativa +$191.485 COP (+21.28%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 1 Jornada • 56 Platos • $900.000 Ventas):</strong><br>Food Cost 43.09% ($387.835 incl. mercado inicial), Labor Cost 28.89% ($260.000) → <strong>Utilidad operativa +$71.585 COP (+7.95%)</strong>.`
           }
         }
       }
@@ -2346,7 +2347,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-21 18:35",
+    ultimaActualizacion: "2026-12-21 19:56",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
