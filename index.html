@@ -3589,7 +3589,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-22 16:31",
+    ultimaActualizacion: "2026-12-22 17:03",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -3843,6 +3843,7 @@ if (typeof module !== "undefined" && module.exports) {
       auditoria: clone(AUDITORIA_DATA),
       fijosMesNotion: clone(AMANTE_RESTAURANTE_DB.meta.costosFijosNoviembreNotion),
       retirosDueno: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.retirosDuenoDic) || []),
+      ajusteCaja: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase) || {}),
       inventarioInsumos: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase) || []),
       updatedAt: new Date().toISOString()
     };
@@ -3888,6 +3889,10 @@ if (typeof module !== "undefined" && module.exports) {
               const existing = Array.isArray(parsed.retirosDueno) ? parsed.retirosDueno : [];
               AMANTE_RESTAURANTE_DB.meta.retirosDuenoDic.forEach((nr) => { if (!existing.some((e) => e.fecha === nr.fecha && e.concepto === nr.concepto && parseNum(e.valor) === parseNum(nr.valor))) existing.unshift(clone(nr)); });
               parsed.retirosDueno = existing;
+            }
+            if (AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase) {
+              if (!parsed.ajusteCaja) parsed.ajusteCaja = {};
+              Object.keys(AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase).forEach((m) => { parsed.ajusteCaja[m] = Object.assign({}, parsed.ajusteCaja[m] || {}, AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase[m]); });
             }
             parsed.dbSyncVersion = currentDbVer;
             changed = true;

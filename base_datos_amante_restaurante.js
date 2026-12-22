@@ -2354,7 +2354,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-22 16:31",
+    ultimaActualizacion: "2026-12-22 17:03",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
