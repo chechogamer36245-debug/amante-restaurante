@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$321k)",
+            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$305k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 2 Jornadas)",
             cierre: "22.12.2026 • 16:17 (Lun 21 y Mar 22 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
             resumenPlatos: "115 Almuerzos servidos en 2 jornadas (Lun 21 – Mar 22 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$321.411 COP (+18.19%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$305.411 COP (+17.28%)",
             margenBrutoBadge: "Labor Cost: 27.73% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $1.769.000 COP",
             badgePico: "Lun 21 Dic • 56 Platos ($900k) | Mar 22 • 59 Platos ($867k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$767.139 COP (mercado para 3–4 días de la semana + carnes + café)",
               laborCostPct: 27.73,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 21 $260k + Mar 22 $230k)",
-              utilidad: 321411,
-              utilidadSub: "+18.19% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
+              utilidad: 305411,
+              utilidadSub: "+17.28% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
               liquidez: 1769000,
               liquidezSub: "Efectivo ($1.068.000) + Transferencias ($701.000) según Registro Dinero",
               capex: 2703670,
@@ -2309,12 +2309,12 @@
               nomina: 490000,
               laborCostPct: 27.73,
               nominaDetalle: "2 jornadas: Lun 21 ($260k) + Mar 22 ($230k)",
-              aseo: 7870,
-              aseoDetalle: "Mar 22 Ara: Desengrasante + Esponjas ($7.870)",
+              aseo: 23870,
+              aseoDetalle: "Mar 22 Ara: Desengrasante + Esponjas ($7.870) + Plásticos: 4 paq bolsas cubiertos ($16.000)",
               extras: 180580,
               extrasDetalle: "Lun 21 Surtitodo ($60.680) + MercadoLibre Maleta domicilio ($119.900)",
-              utilidadNeta: 321411,
-              margenNetoPct: 18.19
+              utilidadNeta: 305411,
+              margenNetoPct: 17.28
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2333,13 +2333,14 @@
               { fecha: "22.12.26", cat: "Cocina", desc: "Callo 1.58kg ($7.9k), Pechuga 2.38kg ($38.08k), Ala 3.73kg ($26.11k), Pulpa cerdo 3.635kg ($65.43k)", prov: "El Barcino", pago: "Transferencia", val: 137520, dest: "Cocina" },
               { fecha: "22.12.26", cat: "Cocina", desc: "Recibos 0736 y 0737: Mercado grande verduras, papas, plátanos y acarreo (+ $884 4x1000 Nu Bre-B)", prov: "El Nevado", pago: "Transferencia", val: 221784, dest: "Cocina" },
               { fecha: "22.12.26", cat: "Aseo", desc: "Fact. J14A422280: 2 Desengrasante Agentex ($4.9k) + 3 Esponjas Esp Ace ($2.97k)", prov: "Ara", pago: "Transferencia", val: 7870, dest: "Higiene" },
-              { fecha: "22.12.26", cat: "Bebidas", desc: "Media libra de café blend (250g)", prov: "Café", pago: "Efectivo", val: 20000, dest: "Bebidas" }
+              { fecha: "22.12.26", cat: "Bebidas", desc: "Media libra de café blend (250g)", prov: "Café", pago: "Efectivo", val: 20000, dest: "Bebidas" },
+              { fecha: "22.12.26", cat: "Aseo", desc: "4 paq bolsas para cubiertos (Porta Cubierto Bio — pagó Sergio, por reembolsar)", prov: "Plásticos", pago: "Efectivo", val: 16000, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "22.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 43.41% ($767.139 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$321.411 COP (+18.19%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 43.41% ($767.139 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$305.411 COP (+17.28%)</strong>.`
           }
         }
       }
@@ -2354,7 +2355,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-22 17:04",
+    ultimaActualizacion: "2026-12-22 17:48",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2387,7 +2388,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de kilo", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsas de jugos", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Trio de cubiertos plasticos", stock: 3, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 0, min: 1, und: "paq" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 4, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Servilletas", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de basura", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Papelería", nombre: "Cinta Papel", stock: 2, min: 1, und: "rollo" },
