@@ -3591,7 +3591,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-22 18:15",
+    ultimaActualizacion: "2026-12-23 10:15",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -3846,6 +3846,7 @@ if (typeof module !== "undefined" && module.exports) {
       fijosMesNotion: clone(AMANTE_RESTAURANTE_DB.meta.costosFijosNoviembreNotion),
       retirosDueno: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.retirosDuenoDic) || []),
       ajusteCaja: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase) || {}),
+      legalChecks: {},
       inventarioInsumos: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase) || []),
       updatedAt: new Date().toISOString()
     };
@@ -4309,6 +4310,7 @@ if (typeof module !== "undefined" && module.exports) {
     else if (ui.tab === 'insumos') container.innerHTML = renderInsumos();
     else if (ui.tab === 'inventario') container.innerHTML = renderInventario();
     else if (ui.tab === 'fijos') container.innerHTML = renderFijos();
+    else if (ui.tab === 'legal') container.innerHTML = renderLegal();
 
     bindContentEvents(container);
   }
@@ -5370,6 +5372,48 @@ ${['Empaques para almuerzos', 'Limpieza y aseo', 'Salón Clientes', 'Cocina y Be
   /* ========================================================================
      TAB 5: GASTOS FIJOS Y AJUSTES
      ======================================================================== */
+  function renderLegal() {
+    const items = (AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.obligacionesLegales2027) || [];
+    const checks = state.legalChecks || {};
+    const doneCount = items.filter((it) => !!checks[it.id]).length;
+    const pendingCount = items.length - doneCount;
+
+    return `
+      <div class="hero-card">
+        <div class="row-between">
+          <span class="hero-label">Calendario Legal & Impuestos 2027</span>
+          <span class="pill ${pendingCount === 0 ? 'pill-green' : 'pill-blue'} num">${doneCount}/${items.length} al día</span>
+        </div>
+        <div class="hero-value" style="font-size:22px;margin-top:6px">Neiva • Cámara, Alcaldía y DIAN</div>
+        <div class="hero-sub">Toca cada obligación para marcarla como pagada o renovada en ${pendingCount > 0 ? pendingCount + ' pendientes' : 'todo al día'}.</div>
+      </div>
+
+      <section>
+        <div class="section-head">
+          <h2 class="section-title">Obligaciones y fechas límite 2027</h2>
+        </div>
+        <div class="list-group">
+          ${items.map((it) => {
+            const done = !!checks[it.id];
+            return `
+              <button class="list-row" data-action="toggle-legal" data-id="${it.id}" type="button" style="text-align:left;align-items:flex-start;gap:12px">
+                <div style="padding-top:2px;font-size:18px;line-height:1">${done ? '✅' : '⬜'}</div>
+                <div class="row-left" style="flex:1">
+                  <div class="row-title" style="${done ? 'text-decoration:line-through;opacity:0.65' : ''}">${it.titulo}</div>
+                  <div class="row-sub" style="margin-top:2px">${it.entidad}</div>
+                  <div style="font-size:11px;color:var(--text-secondary);margin-top:4px;line-height:1.35">${it.nota}</div>
+                </div>
+                <div class="row-right" style="flex-shrink:0;text-align:right">
+                  <span class="pill ${done ? 'pill-green' : 'pill-neutral'}" style="font-size:11px">${it.fechaTexto}</span>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </section>
+    `;
+  }
+
   function renderFijos() {
     const gf = modelo.gastosFijos;
     const eqPlatos = calcularPuntoEquilibrio();
