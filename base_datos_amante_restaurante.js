@@ -2362,7 +2362,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-23 16:52",
+    ultimaActualizacion: "2026-12-23 17:00",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2384,7 +2384,19 @@ const AMANTE_RESTAURANTE_DB = {
       { fecha: "2026-12-21", concepto: "Retiro / Pago dueño Sergio (Efectivo)", valor: 1000000 },
       { fecha: "2026-12-14", concepto: "Retiro Sergio (Restaurante)", valor: 137000 },
       { fecha: "2026-12-04", concepto: "Pago / Retiro Sergio", valor: 150000 },
-      { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
+            { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
+    ],
+    ajusteCajaBase: {
+      diciembre: { efectivo: 2852309, transf: 388313 }
+    },
+    obligacionesLegales2027: [
+      { id: "camara-2027", titulo: "Renovación Cámara de Comercio", entidad: "Cámara de Comercio de Neiva", fechaLimite: "2027-03-31", fechaTexto: "Hasta 31 Mar 2027", categoria: "Registro Mercantil", nota: "Renovación anual obligatoria de matrícula mercantil y establecimiento de comercio (enero a marzo)." },
+      { id: "ica-neiva-2027", titulo: "Impuesto Industria y Comercio (ICA)", entidad: "Alcaldía de Neiva • Secretaría de Hacienda", fechaLimite: "2027-03-31", fechaTexto: "Mar – Abr 2027 (según NIT)", categoria: "Alcaldía / Impuestos", nota: "Declaración y pago anual de ICA + Avisos y Tableros (verificar calendario tributario Neiva 2027)." },
+      { id: "bomberos-2027", titulo: "Certificado Bomberos y Extintores", entidad: "Bomberos de Neiva / Alcaldía", fechaLimite: "2027-03-31", fechaTexto: "Anual • Mar 2027", categoria: "Alcaldía / Seguridad", nota: "Inspección de seguridad y recarga vigente de extintores para establecimiento abierto al público." },
+      { id: "sayco-2027", titulo: "Derechos de Autor (Música)", entidad: "Sayco & Acinpro / OSA", fechaLimite: "2027-03-31", fechaTexto: "Anual • Mar 2027", categoria: "Establecimiento", nota: "Solo aplica si se reproduce música comercial en el salón." },
+      { id: "dian-renta-2027", titulo: "Declaración de Renta / Régimen Simple", entidad: "DIAN", fechaLimite: "2027-08-15", fechaTexto: "Abr – Oct 2027 (según cédula/NIT)", categoria: "Impuestos Nacionales", nota: "RST (abril 2027) o Renta Persona Natural (agosto–octubre 2027 según últimos 2 dígitos)." },
+      { id: "salud-2027", titulo: "Manipulación de Alimentos & Sanidad", entidad: "Secretaría de Salud de Neiva", fechaLimite: "2027-11-01", fechaTexto: "Anual • Nov 2027", categoria: "Sanitario", nota: "Renovación anual de certificados del equipo y concepto sanitario del local (cumplido en nov 2026)." },
+      { id: "contratos-2027", titulo: "Formatos de Turno y Soporte Laboral", entidad: "Control Interno Restaurante", fechaLimite: "2027-12-31", fechaTexto: "Permanente (cada turno)", categoria: "Laboral", nota: "Todo colaborador firma soporte de pago por turno. Verificar afiliaciones vigentes." }
     ],
     inventarioInsumosBase: [
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 45, min: 20, und: "und" },
