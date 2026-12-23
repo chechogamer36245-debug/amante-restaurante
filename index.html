@@ -1364,7 +1364,7 @@ details.clean-details[open] summary {
       rentaLocal: 900000,
 
       servicios: [
-        { concepto: "Energia Electrica (Luz)", dist: "Real Notion", mensual: 614000, dias: 30 },
+        { concepto: "Energia Electrica (Luz)", dist: "Real Notion", mensual: 731650, dias: 30 },
         { concepto: "Gas Natural / Pipeta", dist: "Real Notion", mensual: 228000, dias: 30 },
         { concepto: "LucasPOS (Software POS)", dist: "Real Notion", mensual: 44700, dias: 30 },
         { concepto: "Agua y Alcantarillado", dist: "Real Notion", mensual: 18600, dias: 30 }
@@ -3591,7 +3591,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-23 10:15",
+    ultimaActualizacion: "2026-12-23 10:23",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -3843,7 +3843,7 @@ if (typeof module !== "undefined" && module.exports) {
       version: 1,
       datos,
       auditoria: clone(AUDITORIA_DATA),
-      fijosMesNotion: clone(AMANTE_RESTAURANTE_DB.meta.costosFijosNoviembreNotion),
+      fijosMesNotion: { renta: 900000, luz: 731650, gas: 228000, lucasPos: 0, agua: 30070, claro: 50000, otros: 37500, totalFijosMes: 1977220 },
       retirosDueno: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.retirosDuenoDic) || []),
       ajusteCaja: clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.ajusteCajaBase) || {}),
       legalChecks: {},
@@ -3861,7 +3861,7 @@ if (typeof module !== "undefined" && module.exports) {
           if (!Array.isArray(parsed.inventarioInsumos)) { parsed.inventarioInsumos = clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase) || []); }
           if (!Array.isArray(parsed.retirosDueno)) { parsed.retirosDueno = clone((AMANTE_RESTAURANTE_DB.meta && AMANTE_RESTAURANTE_DB.meta.retirosDuenoDic) || []); }
           if (!parsed.fijosMesNotion) {
-            parsed.fijosMesNotion = clone(AMANTE_RESTAURANTE_DB.meta.costosFijosNoviembreNotion);
+            parsed.fijosMesNotion = { renta: 900000, luz: 731650, gas: 228000, lucasPos: 0, agua: 30070, claro: 50000, otros: 37500, totalFijosMes: 1977220 };
             if (AMANTE_RESTAURANTE_DB.meta && Array.isArray(AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase)) {
               const invList = (Array.isArray(parsed.inventarioInsumos) ? parsed.inventarioInsumos : []).filter((x) => x.nombre !== 'Funda de Cubieros Biodegradable');
               AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase.forEach((b) => {
@@ -3878,7 +3878,7 @@ if (typeof module !== "undefined" && module.exports) {
           if (currentDbVer && parsed.dbSyncVersion !== currentDbVer) {
             parsed.auditoria = clone(AUDITORIA_DATA);
             if (parsed.datos && typeof DATOS_INICIALES !== 'undefined') { parsed.datos.insumos = clone(DATOS_INICIALES.insumos); parsed.datos.servicios = clone(DATOS_INICIALES.servicios); parsed.datos.nomina = clone(DATOS_INICIALES.nomina); parsed.datos.rentaLocal = DATOS_INICIALES.rentaLocal; parsed.datos.gastosExtras = []; }
-            parsed.fijosMesNotion = clone(AMANTE_RESTAURANTE_DB.meta.costosFijosNoviembreNotion);
+            parsed.fijosMesNotion = { renta: 900000, luz: 731650, gas: 228000, lucasPos: 0, agua: 30070, claro: 50000, otros: 37500, totalFijosMes: 1977220 };
             if (AMANTE_RESTAURANTE_DB.meta && Array.isArray(AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase)) {
               const invList = (Array.isArray(parsed.inventarioInsumos) ? parsed.inventarioInsumos : []).filter((x) => x.nombre !== 'Funda de Cubieros Biodegradable');
               AMANTE_RESTAURANTE_DB.meta.inventarioInsumosBase.forEach((b) => {

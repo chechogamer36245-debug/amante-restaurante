@@ -129,7 +129,7 @@
       rentaLocal: 900000,
 
       servicios: [
-        { concepto: "Energia Electrica (Luz)", dist: "Real Notion", mensual: 614000, dias: 30 },
+        { concepto: "Energia Electrica (Luz)", dist: "Real Notion", mensual: 731650, dias: 30 },
         { concepto: "Gas Natural / Pipeta", dist: "Real Notion", mensual: 228000, dias: 30 },
         { concepto: "LucasPOS (Software POS)", dist: "Real Notion", mensual: 44700, dias: 30 },
         { concepto: "Agua y Alcantarillado", dist: "Real Notion", mensual: 18600, dias: 30 }
@@ -2356,7 +2356,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-23 10:15",
+    ultimaActualizacion: "2026-12-23 10:23",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
