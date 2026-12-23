@@ -2361,7 +2361,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-23 17:00",
+    ultimaActualizacion: "2026-12-23 17:03",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2386,7 +2386,7 @@ const AMANTE_RESTAURANTE_DB = {
             { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
     ],
     ajusteCajaBase: {
-      diciembre: { efectivo: 2852309, transf: 388313 }
+      diciembre: { efectivo: 2852309, transf: 362600 }
     },
     obligacionesLegales2027: [
       { id: "camara-2027", titulo: "Renovación Cámara de Comercio", entidad: "Cámara de Comercio de Neiva", fechaLimite: "2027-03-31", fechaTexto: "Hasta 31 Mar 2027", categoria: "Registro Mercantil", nota: "Renovación anual obligatoria de matrícula mercantil y establecimiento de comercio (enero a marzo)." },
