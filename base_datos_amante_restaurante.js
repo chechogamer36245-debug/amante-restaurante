@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$212k)",
+            nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 115 Platos • +$194k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 2 Jornadas)",
             cierre: "22.12.2026 • 16:17 (Lun 21 y Mar 22 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
             resumenPlatos: "115 Almuerzos servidos en 2 jornadas (Lun 21 – Mar 22 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$212.125 COP (+12.00%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$194.053 COP (+10.98%)",
             margenBrutoBadge: "Labor Cost: 27.73% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $1.769.000 COP",
             badgePico: "Lun 21 Dic • 56 Platos ($900k) | Mar 22 • 59 Platos ($867k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$843.825 COP (mercado + carnes + café + hielo + 6L limón)",
               laborCostPct: 27.73,
               laborCostSub: "$490.000 COP en 2 jornadas (Lun 21 $260k + Mar 22 $230k)",
-              utilidad: 212125,
-              utilidadSub: "+12.00% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
+              utilidad: 194053,
+              utilidadSub: "+10.98% utilidad operativa (tras compras iniciales, ventas y nómina Lun–Mar)",
               liquidez: 1769000,
               liquidezSub: "Efectivo ($1.068.000) + Transferencias ($701.000) según Registro Dinero",
               capex: 2703670,
@@ -2309,12 +2309,12 @@
               nomina: 490000,
               laborCostPct: 27.73,
               nominaDetalle: "2 jornadas: Lun 21 ($260k) + Mar 22 ($230k)",
-              aseo: 23870,
-              aseoDetalle: "Mar 22 Ara: Desengrasante + Esponjas ($7.870) + Plásticos: 4 paq bolsas cubiertos ($16.000)",
+              aseo: 41942,
+              aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos 4 paq cubiertos ($16.000) + Mié 23 Plásticos 30 J1 ($18.072)",
               extras: 197180,
               extrasDetalle: "Lun 21 Surtitodo ($60.680) + MercadoLibre Maleta domicilio ($119.900) + Mar 22 La Rosa Dulces ($16.600)",
-              utilidadNeta: 212125,
-              margenNetoPct: 12.0
+              utilidadNeta: 194053,
+              margenNetoPct: 10.98
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2337,13 +2337,14 @@
               { fecha: "22.12.26", cat: "Aseo", desc: "4 paq bolsas para cubiertos (Porta Cubierto Bio — pagó Sergio, por reembolsar)", prov: "Plásticos", pago: "Efectivo", val: 16000, dest: "Empaques" },
               { fecha: "22.12.26", cat: "Extras", desc: "Fact. C11-461130: 2 paq dulces Mentas Chao Fresa x100", prov: "La Rosa", pago: "Transferencia", val: 16600, dest: "Salón Clientes" },
               { fecha: "23.12.26", cat: "Bebidas", desc: "Bolsa de hielo", prov: "Hielo", pago: "Efectivo", val: 5000, dest: "Bebidas" },
-              { fecha: "23.12.26", cat: "Bebidas", desc: "6L de zumo de limón (Edna Rocío Floriano + $286 4x1000 Nu Bre-B)", prov: "Pulpimorena", pago: "Transferencia", val: 71686, dest: "Bebidas" }
+              { fecha: "23.12.26", cat: "Bebidas", desc: "6L de zumo de limón (Edna Rocío Floriano + $286 4x1000 Nu Bre-B)", prov: "Pulpimorena", pago: "Transferencia", val: 71686, dest: "Bebidas" },
+              { fecha: "23.12.26", cat: "Aseo", desc: "30 empaques J1 ($18.000 + $72 4x1000 Nu Bre-B)", prov: "Plásticos y Desechables del Huila", pago: "Transferencia", val: 18072, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "22.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 47.75% ($843.825 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$212.125 COP (+12.00%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 2 Jornadas • 115 Platos • $1.767.000 Ventas):</strong><br>Food Cost 47.75% ($843.825 incl. mercado inicial), Labor Cost 27.73% ($490.000) → <strong>Utilidad operativa +$194.053 COP (+10.98%)</strong>.`
           }
         }
       }
@@ -2358,7 +2359,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-23 16:01",
+    ultimaActualizacion: "2026-12-23 16:16",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2383,7 +2384,7 @@ const AMANTE_RESTAURANTE_DB = {
       { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
     ],
     inventarioInsumosBase: [
-      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 15, min: 20, und: "und" },
+      { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Empaque J1", stock: 45, min: 20, und: "und" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Aluminios", stock: 3, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Sopera Hicopor 16onz", stock: 7, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa Plastica 10kgr", stock: 3, min: 1, und: "paq" },
