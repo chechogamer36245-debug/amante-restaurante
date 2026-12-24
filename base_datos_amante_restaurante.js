@@ -2298,14 +2298,14 @@
               empaques: 64000,
               ajustes: 113000,
               ajustesDetalle: "Adiciones ($70.000) + Postres ($9.000) + Café Neto ($6.000) + Bolsa Café ($28.000) en Notion",
-              costoMateriaPrima: 1194858,
-              foodCostPct: 46.69,
-              alimentosCocina: 1081172,
-              alimentosCocinaDetalle: "Popular ($102.1k) + El Nevado ($263.2k) + El Barcino ($612.7k) + Alsur ($97.2k) + Aguacate ($6k)",
+              costoMateriaPrima: 1221966,
+              foodCostPct: 47.75,
+              alimentosCocina: 1108280,
+              alimentosCocinaDetalle: "Popular ($102.1k) + El Nevado ($263.2k) + El Barcino ($612.7k) + Alsur ($97.2k) + Farduss ($27.1k) + Aguacate ($6k)",
               bebidas: 113686,
               bebidasDetalle: "3 botellones agua ($17k) + Café blend ($20k) + Pulpimorena 6L limón ($71.686) + Hielo ($5k)",
-              utilidadBruta: 1364142,
-              margenBrutoPct: 53.31,
+              utilidadBruta: 1337034,
+              margenBrutoPct: 52.25,
               nomina: 750000,
               laborCostPct: 29.31,
               nominaDetalle: "3 jornadas: Lun 21 ($260k) + Mar 22 ($230k) + Mié 23 ($260k)",
@@ -2313,8 +2313,8 @@
               aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16.000) + Mié 23 Plásticos Huila 30 J1 ($18.072)",
               extras: 197180,
               extrasDetalle: "Surtitodo ($60.680) + MercadoLibre Maleta ($119.900) + La Rosa Dulces ($16.600)",
-              utilidadNeta: 375020,
-              margenNetoPct: 14.65
+              utilidadNeta: 347912,
+              margenNetoPct: 13.60
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2340,14 +2340,15 @@
               { fecha: "23.12.26", cat: "Bebidas", desc: "6L de zumo de limón (Transf. Nu a Edna Rocío Floriano + 4x1000)", prov: "Pulpimorena", pago: "Transferencia", val: 71686, dest: "Bebidas" },
               { fecha: "23.12.26", cat: "Bebidas", desc: "Bolsa de hielo", prov: "Hielo", pago: "Efectivo", val: 5000, dest: "Bebidas" },
               { fecha: "23.12.26", cat: "Aseo", desc: "30 empaques J1 (+ 4x1000 Nu Bre-B)", prov: "Plásticos y Desechables del Huila", pago: "Transferencia", val: 18072, dest: "Empaques" },
-              { fecha: "24.12.26", cat: "Cocina", desc: "Carnes (Nu Bre-B $133.225 + $533 4x1000)", prov: "El Barcino", pago: "Transferencia", val: 133758, dest: "Cocina" }
+              { fecha: "24.12.26", cat: "Cocina", desc: "Carnes (Nu Bre-B $133.225 + $533 4x1000)", prov: "El Barcino", pago: "Transferencia", val: 133758, dest: "Cocina" },
+              { fecha: "24.12.26", cat: "Cocina", desc: "Fact. 6FVE-35622: 3 batavias ($8.25k), aguacate ($6.14k), habichuela ($4.4k), plátano ($3.74k), zanahoria ($2.93k), pepino ($1.3k), bolsa ($350)", prov: "Farduss", pago: "Transferencia", val: 27108, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "22.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "23.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 3 Jornadas • 166 Platos • $2.559.000 Ventas):</strong><br>Food Cost 46.69% ($1.194.858), Labor Cost 29.31% ($750.000) → <strong>Utilidad operativa +$375.020 COP (+14.65%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 3 Jornadas • 166 Platos • $2.559.000 Ventas):</strong><br>Food Cost 47.75% ($1.221.966), Labor Cost 29.31% ($750.000) → <strong>Utilidad operativa +$347.912 COP (+13.60%)</strong>.`
           }
         }
       }
@@ -2362,7 +2363,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-24 07:50",
+    ultimaActualizacion: "2026-12-24 08:18",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
