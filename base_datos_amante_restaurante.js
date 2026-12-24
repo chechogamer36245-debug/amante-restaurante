@@ -2256,23 +2256,23 @@
           4: {
             nombreSemana: "Semana 4: 21 al 26 Diciembre (En Curso • 166 Platos • +$509k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 4 Jornadas)",
-            cierre: "24.12.2026 • 16:25 (Lun 21 – Jue 24 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
-            resumenPlatos: "197 Almuerzos servidos en 4 jornadas (Lun 21 – Jue 24 Dic)",
+            cierre: "24.12.2026 • 16:33 (Lun 21 – Jue 24 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
+            resumenPlatos: "199 Almuerzos servidos en 4 jornadas (Lun 21 – Jue 24 Dic)",
             superavitBadge: "Superávit Operativo Sem 4: +$631.174 COP (+20.36%)",
             margenBrutoBadge: "Labor Cost: 31.62% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $3.143.309 COP",
-            badgePico: "Jue 24 Dic • 31 Platos ($540.5k)",
+            badgePico: "Jue 24 Dic • 33 Platos ($540.5k)",
             cajaFisica: 1866309,
             bancosDigital: 1277000,
             liquidezTotal: 3143309,
             kpi: {
               ventas: 3099500,
-              ventasSub: "197 almuerzos en 4 jornadas (Lun 21 – Jue 24 Dic)",
+              ventasSub: "199 almuerzos en 4 jornadas (Lun 21 – Jue 24 Dic)",
               corrPlatos: 166,
               corrSub: "$2.189.000 COP en 166 Corrientazos (70.6% de ventas • prom. $13.187 c/u)",
-              ejecPlatos: 31,
-              ejecLabel: "Ejecutivos (6) & Especiales (25)",
-              ejecValText: "31 Platos (6 Ejec + 25 Esp)",
+              ejecPlatos: 33,
+              ejecLabel: "Ejecutivos (6) & Especiales (27)",
+              ejecValText: "33 Platos (6 Ejec + 27 Esp)",
               ejecSub: "$695.000 COP ($153k Ejec + $542k Esp) + $78k empaques + $137.5k adic/postres/café",
               foodCostPct: 39.40,
               foodCostSub: "$1.221.132 COP (cocina + bebidas/zumo limón/agua/café/hielo)",
@@ -2294,7 +2294,7 @@
               ejecVal: 153000,
               ejecPlatos: 6,
               espVal: 542000,
-              espPlatos: 25,
+              espPlatos: 27,
               empaques: 78000,
               ajustes: 137500,
               ajustesDetalle: "Adiciones ($90.000) + Postres ($13.500) + Café Neto ($6.000) + Bolsa Café ($28.000) en Notion",
@@ -2320,7 +2320,7 @@
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
               { fecha: "22.12.26", dia: "Martes", corr: 55, vCorr: 734000, ejec: 0, vEjec: 0, esp: 4, vEsp: 82000, emp: 22000, adic: 29000, efec: 584000, transf: 272000, total: 867000, platos: 59, mix: "55 Corr + 4 Esp", mixBadge: "badge-good" },
               { fecha: "23.12.26", dia: "Miércoles", corr: 39, vCorr: 506000, ejec: 0, vEjec: 0, esp: 12, vEsp: 240000, emp: 18000, adic: 28000, efec: 404309, transf: 411000, total: 792000, platos: 51, mix: "39 Corr + 12 Esp", mixBadge: "badge-good" },
-              { fecha: "24.12.26", dia: "Jueves", corr: 26, vCorr: 352000, ejec: 2, vEjec: 50000, esp: 3, vEsp: 100000, emp: 14000, adic: 24500, efec: 394000, transf: 165000, total: 540500, platos: 31, mix: "26 Corr + 2 Ejec + 3 Esp", mixBadge: "badge-good" }
+              { fecha: "24.12.26", dia: "Jueves", corr: 26, vCorr: 352000, ejec: 2, vEjec: 50000, esp: 5, vEsp: 100000, emp: 14000, adic: 24500, efec: 394000, transf: 165000, total: 540500, platos: 33, mix: "26 Corr + 2 Ejec + 5 Esp", mixBadge: "badge-good" }
             ],
             compras: [
               { fecha: "20.12.26", cat: "Cocina", desc: "Fact. GW334186: Arroz Florhuila ($44.99k), 5 Fríjol ($19.75k), Lenteja/Arveja/Garbanzo ($9.05k), Pastas ($16.2k), Sal 3kg ($8.05k), Finas hierbas/Color ($3.8k)", prov: "Popular", pago: "Efectivo", val: 102090, dest: "Cocina" },
@@ -2354,7 +2354,7 @@
               { fecha: "23.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "24.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 4 Jornadas • 197 Platos • $3.099.500 Ventas):</strong><br>Food Cost 39.40% ($1.221.132), Labor Cost 31.62% ($980.000) → <strong>Utilidad operativa +$631.174 COP (+20.36%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 4 Jornadas • 199 Platos • $3.099.500 Ventas):</strong><br>Food Cost 39.40% ($1.221.132), Labor Cost 31.62% ($980.000) → <strong>Utilidad operativa +$631.174 COP (+20.36%)</strong>.`
           }
         }
       }
@@ -2369,7 +2369,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-24 16:26",
+    ultimaActualizacion: "2026-12-24 16:33",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
