@@ -2311,10 +2311,10 @@
               nominaDetalle: "3 jornadas: Lun 21 ($260k) + Mar 22 ($230k) + Mié 23 ($260k)",
               aseo: 41942,
               aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16.000) + Mié 23 Plásticos Huila 30 J1 ($18.072)",
-              extras: 197180,
-              extrasDetalle: "Surtitodo ($60.680) + MercadoLibre Maleta ($119.900) + La Rosa Dulces ($16.600)",
-              utilidadNeta: 354746,
-              margenNetoPct: 13.86
+              extras: 215252,
+              extrasDetalle: "Surtitodo ($60.680) + MercadoLibre Maleta ($119.900) + La Rosa Dulces ($16.600) + Tejidos y Bordados ($18.072)",
+              utilidadNeta: 336674,
+              margenNetoPct: 13.16
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2342,14 +2342,15 @@
               { fecha: "23.12.26", cat: "Aseo", desc: "30 empaques J1 (+ 4x1000 Nu Bre-B)", prov: "Plásticos y Desechables del Huila", pago: "Transferencia", val: 18072, dest: "Empaques" },
               { fecha: "24.12.26", cat: "Cocina", desc: "Carnes (Nu Bre-B $133.225 + $533 4x1000)", prov: "El Barcino", pago: "Transferencia", val: 133758, dest: "Cocina" },
               { fecha: "24.12.26", cat: "Cocina", desc: "Fact. 6FVE-35622: 3 batavias ($8.25k), aguacate ($6.14k), habichuela ($4.4k), plátano ($3.74k), zanahoria ($2.93k), pepino ($1.3k), bolsa ($350)", prov: "Farduss", pago: "Transferencia", val: 27108, dest: "Cocina" },
-              { fecha: "24.12.26", cat: "Cocina", desc: "Fact. BV944081: Plátano verde 1.504 kg", prov: "Supermercado San Pedro", pago: "Transferencia", val: 5114, dest: "Cocina" }
+              { fecha: "24.12.26", cat: "Cocina", desc: "Fact. BV944081: Plátano verde 1.504 kg", prov: "Supermercado San Pedro", pago: "Transferencia", val: 5114, dest: "Cocina" },
+              { fecha: "24.12.26", cat: "Extras", desc: "Bordado de maletín de domicilio — Danith Sánchez (Nu Bre-B $18.000 + $72 4x1000)", prov: "Tejidos y Bordados del Huila", pago: "Transferencia", val: 18072, dest: "Domicilios" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "22.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "23.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 3 Jornadas • 166 Platos • $2.559.000 Ventas):</strong><br>Food Cost 47.48% ($1.215.132), Labor Cost 29.31% ($750.000) → <strong>Utilidad operativa +$354.746 COP (+13.86%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 3 Jornadas • 166 Platos • $2.559.000 Ventas):</strong><br>Food Cost 47.48% ($1.215.132), Labor Cost 29.31% ($750.000) → <strong>Utilidad operativa +$336.674 COP (+13.16%)</strong>.`
           }
         }
       }
@@ -2364,7 +2365,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-24 09:11",
+    ultimaActualizacion: "2026-12-24 11:04",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
