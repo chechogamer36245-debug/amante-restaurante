@@ -2258,7 +2258,7 @@
             subtituloSemana: "Semana 4 de Diciembre de 2026 (Lunes 21 al Sábado 26 de Diciembre • 4 Jornadas)",
             cierre: "24.12.2026 • 16:33 (Lun 21 – Jue 24 sincronizados 100%: Ventas, Dinero, Nómina y Compras)",
             resumenPlatos: "199 Almuerzos servidos en 4 jornadas (Lun 21 – Jue 24 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$606.124 COP (+19.56%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$398.474 COP (+12.86%)",
             margenBrutoBadge: "Labor Cost: 31.62% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $3.143.309 COP",
             badgePico: "Jue 24 Dic • 33 Platos ($540.5k)",
@@ -2274,12 +2274,12 @@
               ejecLabel: "Ejecutivos (6) & Especiales (27)",
               ejecValText: "33 Platos (6 Ejec + 27 Esp)",
               ejecSub: "$695.000 COP ($153k Ejec + $542k Esp) + $78k empaques + $137.5k adic/postres/café",
-              foodCostPct: 40.21,
-              foodCostSub: "$1.246.182 COP (cocina + bebidas/zumo limón/agua/café/hielo)",
+              foodCostPct: 46.91,
+              foodCostSub: "$1.453.832 COP (cocina + bebidas/zumo limón/agua/café/hielo)",
               laborCostPct: 31.62,
               laborCostSub: "$980.000 COP en 4 jornadas (Lun 21 $260k + Mar 22 $230k + Mié 23 $260k + Jue 24 $230k)",
-              utilidad: 606124,
-              utilidadSub: "+19.56% utilidad operativa (tras compras, ventas y nómina Lun–Sáb)",
+              utilidad: 398474,
+              utilidadSub: "+12.86% utilidad operativa (tras compras, ventas y nómina Lun–Sáb)",
               liquidez: 3143309,
               liquidezSub: "Efectivo ($1.866.309) + Transferencias ($1.277.000) según Registro Dinero",
               capex: 2703670,
@@ -2298,14 +2298,14 @@
               empaques: 78000,
               ajustes: 137500,
               ajustesDetalle: "Adiciones ($90.000) + Postres ($13.500) + Café Neto ($6.000) + Bolsa Café ($28.000) en Notion",
-              costoMateriaPrima: 1246182,
-              foodCostPct: 40.21,
-              alimentosCocina: 1138444,
-              alimentosCocinaDetalle: "Popular ($127.1k) + El Nevado ($263.2k) + El Barcino ($612.7k) + Alsur ($97.2k) + Farduss ($27.1k) + San Pedro ($5.1k) + Aguacate ($6k)",
+              costoMateriaPrima: 1453832,
+              foodCostPct: 46.91,
+              alimentosCocina: 1346094,
+              alimentosCocinaDetalle: "Popular ($127.1k) + El Nevado ($369.2k) + El Barcino ($714.3k) + Alsur ($97.2k) + Farduss ($27.1k) + San Pedro ($5.1k) + Aguacate ($6k)",
               bebidas: 107738,
               bebidasDetalle: "3 botellones agua ($17k) + Garrafón 20L ($6k) + Café blend ($20k) + Pulpimorena 5L limón ($59.738) + Hielo ($5k)",
-              utilidadBruta: 1853318,
-              margenBrutoPct: 59.79,
+              utilidadBruta: 1645668,
+              margenBrutoPct: 53.09,
               nomina: 980000,
               laborCostPct: 31.62,
               nominaDetalle: "4 jornadas: Lun 21 ($260k) + Mar 22 ($230k) + Mié 23 ($260k) + Jue 24 ($230k)",
@@ -2313,8 +2313,8 @@
               aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16.000) + Mié 23 Plásticos Huila 30 J1 ($18.072)",
               extras: 225252,
               extrasDetalle: "Surtitodo ($60.680) + MercadoLibre Maleta ($119.900) + La Rosa Dulces ($16.600) + Tejidos y Bordados ($18.072) + Torta ($10.000)",
-              utilidadNeta: 606124,
-              margenNetoPct: 19.56
+              utilidadNeta: 398474,
+              margenNetoPct: 12.86
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2347,7 +2347,9 @@
               { fecha: "24.12.26", cat: "Extras", desc: "Bordado de maletín de domicilio — Danith Sánchez (Nu Bre-B $18.000 + $72 4x1000)", prov: "Tejidos y Bordados del Huila", pago: "Transferencia", val: 18072, dest: "Domicilios" },
               { fecha: "24.12.26", cat: "Bebidas", desc: "Garrafón de agua 20L", prov: "Agua", pago: "Efectivo", val: 6000, dest: "Bebidas" },
               { fecha: "24.12.26", cat: "Extras", desc: "Torta", prov: "Varios", pago: "Efectivo", val: 10000, dest: "Bienestar" },
-              { fecha: "26.12.26", cat: "Cocina", desc: "Fact. HD55557: 3 Arroz Florhuila ($6.45k), 3 Frijol Nima ($11.85k), 2 Macarrón ($3.5k), 1 Fideo ($3.25k)", prov: "Popular", pago: "Transferencia", val: 25050, dest: "Cocina" }
+              { fecha: "26.12.26", cat: "Cocina", desc: "Fact. HD55557: 3 Arroz Florhuila ($6.45k), 3 Frijol Nima ($11.85k), 2 Macarrón ($3.5k), 1 Fideo ($3.25k)", prov: "Popular", pago: "Transferencia", val: 25050, dest: "Cocina" },
+              { fecha: "26.12.26", cat: "Cocina", desc: "Pulpa cerdo 1.075kg ($19.35k), Hueso rojo 1.55kg ($7.75k), Pecho 1.575kg ($40.95k), Pernil 3.36kg ($33.6k) — 7.56kg", prov: "El Barcino", pago: "Transferencia", val: 101650, dest: "Cocina" },
+              { fecha: "26.12.26", cat: "Cocina", desc: "Recibo 0785: 6lb pastusa, 3lb criolla, 3lb tallo, tomate, 3 pepinos, 4 batavias, 4lb zanahoria, 20 plátanos, blanca, habichuela", prov: "El Nevado", pago: "Transferencia", val: 106000, dest: "Cocina" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2355,7 +2357,7 @@
               { fecha: "23.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 4h), Camila ($30k, 4h)", total: 260000 },
               { fecha: "24.12.26", dia: "Jueves", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 4 Jornadas • 199 Platos • $3.099.500 Ventas):</strong><br>Food Cost 40.21% ($1.246.182), Labor Cost 31.62% ($980.000) → <strong>Utilidad operativa +$606.124 COP (+19.56%)</strong>.`
+            bannerNomina: `<strong>🔥 SEMANA 4 DICIEMBRE (21–26 Dic • 4 Jornadas • 199 Platos • $3.099.500 Ventas):</strong><br>Food Cost 46.91% ($1.453.832), Labor Cost 31.62% ($980.000) → <strong>Utilidad operativa +$398.474 COP (+12.86%)</strong>.`
           }
         }
       }
@@ -2370,7 +2372,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-26 08:33",
+    ultimaActualizacion: "2026-12-26 08:50",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
