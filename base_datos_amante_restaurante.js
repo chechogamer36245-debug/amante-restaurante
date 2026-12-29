@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 31 Diciembre (Cierre de Mes • 283 Platos • +$932k)",
+            nombreSemana: "Semana 4: 21 al 31 Diciembre (Cierre de Mes • 283 Platos • +$931k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (21 al 31 de Diciembre • 6 Jornadas hasta Lun 28)",
-            cierre: "29.12.2026 • 08:56 (Lun 21 – Lun 28 + Plásticos Mar 29 sincronizados)",
+            cierre: "29.12.2026 • 09:47 (Lun 21 – Lun 28 + Plásticos Mar 29 c/ 4x1000 sincronizados)",
             resumenPlatos: "283 Almuerzos servidos en 6 jornadas (Lun 21 – Lun 28 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$931.862 COP (+20.66%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$931.375 COP (+20.65%)",
             margenBrutoBadge: "Labor Cost: 31.93% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $4.554.309 COP",
             badgePico: "Lun 28 Dic • 50 Platos ($803k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$1.749.644 COP (cocina + bebidas/zumo limón/panela/agua/café/hielo)",
               laborCostPct: 31.93,
               laborCostSub: "$1.440.000 COP en 6 jornadas (Lun 21 – Lun 28)",
-              utilidad: 931862,
-              utilidadSub: "+20.66% utilidad operativa (Semana 4 cierre de mes Lun 21 – Mar 29)",
+              utilidad: 931375,
+              utilidadSub: "+20.65% utilidad operativa (Semana 4 cierre de mes Lun 21 – Mar 29)",
               liquidez: 4554309,
               liquidezSub: "Efectivo ($2.666.309) + Transferencias ($1.888.000) según Registro Dinero",
               capex: 2703670,
@@ -2309,12 +2309,12 @@
               nomina: 1440000,
               laborCostPct: 31.93,
               nominaDetalle: "6 jornadas: Lun 21 ($260k) + Mar 22 ($230k) + Mié 23 ($260k) + Jue 24 ($230k) + Sáb 26 ($230k) + Lun 28 ($230k)",
-              aseo: 163742,
-              aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16.000) + Mié 23 Plásticos Huila 30 J1 ($18.072) + Mar 29 Plásticos Huila 100 J1/Cont/Cub/Tisu ($121.800)",
+              aseo: 164229,
+              aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16.000) + Mié 23 Plásticos Huila 30 J1 ($18.072) + Mar 29 Plásticos Huila 100 J1/Cont/Cub/Tisu + 4x1000 ($122.287)",
               extras: 225252,
               extrasDetalle: "Surtitodo ($60.680) + MercadoLibre Maleta ($119.900) + La Rosa Dulces ($16.600) + Tejidos y Bordados ($18.072) + Torta ($10.000)",
-              utilidadNeta: 931862,
-              margenNetoPct: 20.66
+              utilidadNeta: 931375,
+              margenNetoPct: 20.65
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2358,7 +2358,7 @@
               { fecha: "28.12.26", cat: "Cocina", desc: "Pernil 1.87kg ($18.7k), Pulpa cerdo 1.06kg ($19.08k), Pechuga 1.315kg ($21.04k), Hueso rojo ($7.55k), Molida 2.025kg ($44.55k) + $444 4x1000", prov: "El Barcino", pago: "Transferencia", val: 111364, dest: "Cocina" },
               { fecha: "28.12.26", cat: "Bebidas", desc: "Garrafón de agua 20L", prov: "Agua", pago: "Efectivo", val: 6000, dest: "Bebidas" },
               { fecha: "28.12.26", cat: "Cocina", desc: "Aguacate", prov: "Calle", pago: "Efectivo", val: 5000, dest: "Cocina" },
-              { fecha: "29.12.26", cat: "Aseo", desc: "100 J1 ($49.5k), 3 Cont 16oz ($37.5k), Cuchillo/Tenedor/Cuchara x100 ($14.4k), 3 Tisu ($20.4k)", prov: "Plásticos y Desechables del Huila", pago: "Transferencia", val: 121800, dest: "Empaques" }
+              { fecha: "29.12.26", cat: "Aseo", desc: "100 J1 ($49.5k), 3 Cont 16oz ($37.5k), Cuchillo/Tenedor/Cuchara x100 ($14.4k), 3 Tisu ($20.4k) + $487 4x1000 Nu Bre-B", prov: "Plásticos y Desechables del Huila", pago: "Transferencia", val: 122287, dest: "Empaques" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2368,7 +2368,7 @@
               { fecha: "26.12.26", dia: "Sábado", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 },
               { fecha: "28.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🏆 SEMANA 4 DICIEMBRE (21–31 Dic • 6 Jornadas hasta Lun 28 + Compras Mar 29 • 283 Platos • $4.510.500 Ventas):</strong><br>Food Cost 38.79% ($1.749.644), Labor Cost 31.93% ($1.440.000), Aseo/Empaques $163.742 → <strong>Utilidad operativa +$931.862 COP (+20.66%)</strong>.`
+            bannerNomina: `<strong>🏆 SEMANA 4 DICIEMBRE (21–31 Dic • 6 Jornadas hasta Lun 28 + Compras Mar 29 • 283 Platos • $4.510.500 Ventas):</strong><br>Food Cost 38.79% ($1.749.644), Labor Cost 31.93% ($1.440.000), Aseo/Empaques $164.229 → <strong>Utilidad operativa +$931.375 COP (+20.65%)</strong>.`
           }
         }
       }
@@ -2383,7 +2383,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-29 08:56",
+    ultimaActualizacion: "2026-12-29 09:47",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
