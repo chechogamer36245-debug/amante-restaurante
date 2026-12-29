@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Amante Domicilios • Neiva</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --panel-2: #1f242e;
+      --border: #2c3342;
+      --text: #f3f5f8;
+      --muted: #9aa4b5;
+      --brand: #e63946;
+      --brand-2: #ff6b6b;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --info: #38bdf8;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .brand-badge {
+      background: var(--brand);
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 17px;
+    }
+    .sub-muted {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .mode-switch {
+      display: flex;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mode-btn.active {
+      background: var(--brand);
+      color: #fff;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--muted);
+    }
+    .dot.live { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+    .dot.warn { background: var(--warn); }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      flex: 1;
+      min-height: 0;
+    }
+    aside {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow-y: auto;
+      padding: 12px;
+      gap: 12px;
+    }
+    #mapWrap {
+      position: relative;
+      min-height: 260px;
+      height: 100%;
+    }
+    #map {
+      width: 100%;
+      height: 100%;
+      background: #141820;
+    }
+    .map-overlay-bar {
+      position: absolute;
+      top: 12px;
+      left: 56px;
+      right: 12px;
+      z-index: 500;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      pointer-events: none;
+    }
+    .map-chip {
+      pointer-events: auto;
+      background: rgba(23, 26, 33, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0,0,0,.35);
+    }
+    .card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .card-title {
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    label {
+      font-size: 11px;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 3px;
+    }
+    input, select, textarea {
+      width: 100%;
+      background: #12151c;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 13px;
+      outline: none;
+    }
+    input:focus, select:focus {
+      border-color: var(--info);
+    }
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: opacity .15s, transform .05s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-ok { background: var(--ok); color: #052e16; }
+    .btn-warn { background: var(--warn); color: #271502; }
+    .btn-info { background: var(--info); color: #082f49; }
+    .btn-ghost {
+      background: #12151c;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-sm { padding: 6px 9px; font-size: 12px; border-radius: 8px; }
+
+    .node-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .node-item {
+      background: #12151c;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .node-item.delivered {
+      opacity: 0.58;
+      border-color: #1f4d33;
+    }
+    .node-item.active-stop {
+      border-color: var(--info);
+      box-shadow: 0 0 0 1px rgba(56,189,248,0.25);
+    }
+    .node-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .node-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .node-item.delivered .node-num { background: var(--ok); color: #052e16; }
+    .node-info { flex: 1; min-width: 0; }
+    .node-name { font-weight: 700; font-size: 13px; }
+    .node-addr { font-size: 12px; color: var(--muted); word-break: break-word; }
+    .node-meta {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11px;
+      color: var(--info);
+    }
+    .node-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .status-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .st-pending { background: rgba(245,158,11,.15); color: var(--warn); }
+    .st-near { background: rgba(56,189,248,.18); color: var(--info); }
+    .st-done { background: rgba(34,197,94,.18); color: var(--ok); }
+
+    .toast {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 9999;
+      background: #111827;
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      box-shadow: 0 10px 25px rgba(0,0,0,.45);
+      display: none;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 860px) {
+      .layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 46dvh 1fr;
+      }
+      aside {
+        order: 2;
+        border-right: none;
+        border-top: 1px solid var(--border);
+      }
+      #mapWrap {
+        order: 1;
+      }
+      .map-overlay-bar { left: 10px; top: auto; bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-badge">🛵</div>
+    <div>
+      <div>Amante Domicilios • Neiva</div>
+      <div class="sub-muted">Cr 12 # 7-73, Altico • Sala: <span id="roomLabel">—</span></div>
+    </div>
+  </div>
+
+  <div class="mode-switch">
+    <button class="mode-btn active" id="btnModeAdmin" onclick="setMode('admin')">Administrador</button>
+    <button class="mode-btn" id="btnModeDriver" onclick="setMode('domiciliario')">Domiciliario (GPS)</button>
+  </div>
+
+  <div class="header-actions">
+    <span class="pill"><span class="dot" id="syncDot"></span><span id="syncStatus">Conectando…</span></span>
+    <button class="btn btn-ghost btn-sm" onclick="copyDriverLink()">📲 Link Domiciliario</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <!-- ADMIN PANEL -->
+    <div id="adminControls" class="card">
+      <div class="card-title">
+        <span>➕ Nuevo Pedido (Nodo)</span>
+        <button class="btn btn-ghost btn-sm" id="btnPickMap" onclick="toggleMapPick()">📍 Tocar mapa</button>
+      </div>
+      <div>
+        <label>Cliente</label>
+        <input id="inCliente" placeholder="Ej: Carlos Pérez" />
+      </div>
+      <div>
+        <label>Dirección o Barrio en Neiva</label>
+        <div style="display:flex; gap:6px;">
+          <input id="inDir" placeholder="Ej: Calle 18 # 5-40 Quirinal" />
+          <button class="btn btn-info btn-sm" onclick="geocodeAddress()" title="Buscar en Neiva">🔍</button>
+        </div>
+        <div id="coordPreview" class="sub-muted" style="margin-top:4px;">Sin coordenadas aún (usa 🔍 o 📍 Tocar mapa)</div>
+      </div>
+      <div class="row-2">
+        <div>
+          <label>Teléfono</label>
+          <input id="inTel" placeholder="318..." />
+        </div>
+        <div>
+          <label>Valor / Pago</label>
+          <input id="inValor" placeholder="$15.000 Efectivo" />
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="addOrder()">Agregar Nodo a la Ruta</button>
+    </div>
+
+    <!-- ROUTE SUMMARY -->
+    <div class="card">
+      <div class="card-title">
+        <span>🗺️ Ruta Óptima por Nodos</span>
+        <button class="btn btn-info btn-sm" onclick="optimizeAndDrawRoute(true)">⚡ Recalcular</button>
+      </div>
+      <div id="routeSummary" class="sub-muted">Agrega 1 o más pedidos para calcular la ruta más rápida de ida y retorno.</div>
+      <div style="display:flex; gap:6px; align-items:center; justify-content:space-between; flex-wrap:wrap;">
+        <label style="display:flex; align-items:center; gap:6px; margin:0; cursor:pointer; color:var(--text); font-size:12px;">
+          <input type="checkbox" id="chkTelegram" checked style="width:auto;" />
+          Alertas Telegram
+        </label>
+        <button class="btn btn-ghost btn-sm" onclick="configureTelegram()">⚙️ Bot Telegram</button>
+      </div>
+    </div>
+
+    <!-- DRIVER GPS CONTROLS (VISIBLE IN DRIVER MODE) -->
+    <div id="driverControls" class="card hidden">
+      <div class="card-title">
+        <span>📡 Panel Domiciliario</span>
+        <span class="sub-muted" id="gpsStats">GPS apagado</span>
+      </div>
+      <button class="btn btn-ok" id="btnToggleGps" onclick="toggleDriverGPS()">▶️ Iniciar GPS en Vivo</button>
+      <div class="sub-muted">Al acercarte a menos de 250 m de un nodo, se enviará aviso automático de "a 1 minuto" por Telegram.</div>
+    </div>
+
+    <!-- NODES LIST -->
+    <div class="card">
+      <div class="card-title">
+        <span>📦 Paradas (<span id="nodeCount">0</span>)</span>
+        <button class="btn btn-ghost btn-sm" onclick="clearDelivered()">Limpiar entregados</button>
+      </div>
+      <div id="nodeList" class="node-list"></div>
+    </div>
+  </aside>
+
+  <div id="mapWrap">
+    <div class="map-overlay-bar">
+      <div class="map-chip" id="chipOrigin">🏠 Origen: Amante Cr 12 # 7-73</div>
+      <div class="map-chip" id="chipDriver">🛵 Domiciliario: Sin señal GPS</div>
+    </div>
+    <div id="map"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  // === CONFIGURACIÓN BASE ===
+  const RESTAURANTE = {
+    nombre: "Amante Restaurante (Cr 12 # 7-73, Altico)",
+    lat: 2.9288,
+    lng: -75.2814
+  };
+
+  const urlParams = new URLSearchParams(window.location.search);
+  let currentMode = urlParams.get('modo') === 'domiciliario' ? 'domiciliario' : 'admin';
+
+  // Sala única para sincronizar Admin <-> Domiciliario vía ntfy.sh
+  let roomId = urlParams.get('sala') || localStorage.getItem('amante_dom_room');
+  if (!roomId) {
+    roomId = 'amante-neiva-' + Math.random().toString(36).slice(2, 8);
+    localStorage.setItem('amante_dom_room', roomId);
+  } else {
+    localStorage.setItem('amante_dom_room', roomId);
+  }
+  document.getElementById('roomLabel').textContent = roomId;
+
+  // Token y Chat ID de Telegram guardados SOLO en localStorage del navegador (cero secretos en GitHub)
+  if (urlParams.get('tg_token')) localStorage.setItem('amante_tg_token', urlParams.get('tg_token'));
+  if (urlParams.get('tg_chat')) localStorage.setItem('amante_tg_chat', urlParams.get('tg_chat'));
+
+  // Estado principal
+  let orders = JSON.parse(localStorage.getItem('amante_dom_orders_' + roomId) || '[]');
+  let draftCoord = null;
+  let pickingMap = false;
+  let driverPos = null;
+  let gpsWatchId = null;
+  let routePolyline = null;
+  let legMarkers = [];
+  let nodeMarkers = [];
+  let driverMarker = null;
+  let eventSource = null;
+
+  // === MAPA LEAFLET (NEIVA, HUILA) ===
+  const map = L.map('map').setView([RESTAURANTE.lat, RESTAURANTE.lng], 14);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; OpenStreetMap'
+  }).addTo(map);
+
+  const originIcon = L.divIcon({
+    className: '',
+    html: `<div style="background:#e63946;color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.45);">🏠</div>`,
+    iconSize: [34, 34],
+    iconAnchor: [17, 17]
+  });
+  L.marker([RESTAURANTE.lat, RESTAURANTE.lng], { icon: originIcon })
+    .addTo(map)
+    .bindPopup(`<b>${RESTAURANTE.nombre}</b><br>Nodo Origen (0)`);
+
+  map.on('click', (e) => {
+    if (!pickingMap) return;
+    draftCoord = { lat: Number(e.latlng.lat.toFixed(6)), lng: Number(e.latlng.lng.toFixed(6)) };
+    document.getElementById('coordPreview').textContent = `📍 Punto fijado: ${draftCoord.lat}, ${draftCoord.lng}`;
+    pickingMap = false;
+    document.getElementById('btnPickMap').textContent = '📍 Tocar mapa';
+    showToast('Ubicación seleccionada en el mapa');
+  });
+
+  function toggleMapPick() {
+    pickingMap = !pickingMap;
+    document.getElementById('btnPickMap').textContent = pickingMap ? '✋ Toca el mapa ahora…' : '📍 Tocar mapa';
+    if (pickingMap) showToast('Toca cualquier punto en el mapa de Neiva');
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 3200);
+  }
+
+  function saveOrdersLocal() {
+    localStorage.setItem('amante_dom_orders_' + roomId, JSON.stringify(orders));
+  }
+
+  // === MODO ADMIN / DOMICILIARIO ===
+  function setMode(mode) {
+    currentMode = mode;
+    document.getElementById('btnModeAdmin').classList.toggle('active', mode === 'admin');
+    document.getElementById('btnModeDriver').classList.toggle('active', mode === 'domiciliario');
+    document.getElementById('adminControls').classList.toggle('hidden', mode !== 'admin');
+    document.getElementById('driverControls').classList.toggle('hidden', mode !== 'domiciliario');
+    renderNodes();
+  }
+
+  function copyDriverLink() {
+    const base = window.location.href.split('?')[0];
+    const link = `${base}?modo=domiciliario&sala=${encodeURIComponent(roomId)}`;
+    navigator.clipboard?.writeText(link).then(
+      () => showToast('Link de Domiciliario copiado al portapapeles'),
+      () => prompt('Copia este link para el domiciliario:', link)
+    );
+  }
+
+  // === GEOCODIFICACIÓN EN NEIVA ===
+  async function geocodeAddress() {
+    const dir = document.getElementById('inDir').value.trim();
+    if (!dir) return showToast('Escribe una dirección o barrio primero');
+    document.getElementById('coordPreview').textContent = 'Buscando en Neiva…';
+    try {
+      const q = encodeURIComponent(`${dir}, Neiva, Huila, Colombia`);
+      const res = await fetch(`https://nominatim.openstreetmap.org/search?q=${q}&format=json&limit=1`);
+      const data = await res.json();
+      if (data && data.length > 0) {
+        draftCoord = { lat: Number(parseFloat(data[0].lat).toFixed(6)), lng: Number(parseFloat(data[0].lon).toFixed(6)) };
+        document.getElementById('coordPreview').textContent = `✅ Encontrado: ${draftCoord.lat}, ${draftCoord.lng}`;
+        map.setView([draftCoord.lat, draftCoord.lng], 15);
+      } else {
+        document.getElementById('coordPreview').textContent = 'No encontrado exacto — usa "📍 Tocar mapa"';
+      }
+    } catch (err) {
+      document.getElementById('coordPreview').textContent = 'Error de red — usa "📍 Tocar mapa"';
+    }
+  }
+
+  // === AGREGAR NODO ===
+  async function addOrder() {
+    const cliente = document.getElementById('inCliente').value.trim();
+    const dir = document.getElementById('inDir').value.trim();
+    const tel = document.getElementById('inTel').value.trim();
+    const valor = document.getElementById('inValor').value.trim();
+    if (!cliente || !dir) return showToast('Cliente y dirección son obligatorios');
+
+    if (!draftCoord) {
+      await geocodeAddress();
+    }
+    if (!draftCoord) {
+      return showToast('Fija el punto en el mapa con "📍 Tocar mapa"');
+    }
+
+    const order = {
+      id: 'ord_' + Date.now().toString(36),
+      cliente,
+      dir,
+      tel,
+      valor: valor || 'Por confirmar',
+      lat: draftCoord.lat,
+      lng: draftCoord.lng,
+      status: 'pending', // pending | near | delivered
+      orderIndex: orders.length + 1,
+      notifiedNear: false
+    };
+    orders.push(order);
+    draftCoord = null;
+    document.getElementById('inCliente').value = '';
+    document.getElementById('inDir').value = '';
+    document.getElementById('inTel').value = '';
+    document.getElementById('inValor').value = '';
+    document.getElementById('coordPreview').textContent = 'Sin coordenadas aún (usa 🔍 o 📍 Tocar mapa)';
+
+    saveOrdersLocal();
+    await optimizeAndDrawRoute(true);
+    broadcastState('orders_sync');
+  }
+
+  // === DISTANCIA HAVERSINE (metros) ===
+  function haversineMeters(a, b) {
+    const R = 6371000;
+    const dLat = (b.lat - a.lat) * Math.PI / 180;
+    const dLon = (b.lng - a.lng) * Math.PI / 180;
+    const lat1 = a.lat * Math.PI / 180;
+    const lat2 = b.lat * Math.PI / 180;
+    const x = Math.sin(dLat / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
+  }
+
+  // === OPTIMIZACIÓN DE RUTA POR NODOS (OSRM + TSP FALLBACK) ===
+  async function optimizeAndDrawRoute(recalculateOrder = false) {
+    const pending = orders.filter(o => o.status !== 'delivered');
+    clearMapRoutes();
+
+    if (pending.length === 0) {
+      document.getElementById('routeSummary').textContent = 'No hay pedidos pendientes. Todos entregados o sin asignar.';
+      renderNodes();
+      return;
+    }
+
+    // Coordenadas para OSRM: Origen + Nodos pendientes
+    const coords = [`${RESTAURANTE.lng},${RESTAURANTE.lat}`]
+      .concat(pending.map(p => `${p.lng},${p.lat}`));
+
+    let drawn = false;
+    try {
+      if (pending.length === 1) {
+        // 1 nodo: ida y regreso al restaurante
+        const url = `https://router.project-osrm.org/route/v1/driving/${coords[0]};${coords[1]};${coords[0]}?overview=full&geometries=geojson`;
+        const res = await fetch(url);
+        const data = await res.json();
+        if (data.code === 'Ok' && data.routes?.length) {
+          const r = data.routes[0];
+          drawGeoJsonRoute(r.geometry);
+          const km = (r.distance / 1000).toFixed(2);
+          const min = Math.max(1, Math.round(r.duration / 60));
+          const idaMin = Math.max(1, Math.round((r.legs[0]?.duration || r.duration / 2) / 60));
+          pending[0].etaMin = idaMin;
+          pending[0].distKm = ((r.legs[0]?.distance || r.distance / 2) / 1000).toFixed(2);
+          document.getElementById('routeSummary').innerHTML =
+            `<b>1 Nodo activo</b> • Ida: <b>${pending[0].distKm} km (~${idaMin} min)</b> • Ida + Retorno: <b>${km} km (~${min} min)</b>`;
+          drawn = true;
+        }
+      } else {
+        // 2+ nodos: OSRM Trip API (TSP ida y vuelta al origen)
+        const url = `https://router.project-osrm.org/trip/v1/driving/${coords.join(';')}?source=first&roundtrip=true&overview=full&geometries=geojson`;
+        const res = await fetch(url);
+        const data = await res.json();
+        if (data.code === 'Ok' && data.trips?.length) {
+          const trip = data.trips[0];
+          drawGeoJsonRoute(trip.geometry);
+
+          if (recalculateOrder && data.waypoints) {
+            // Reordenar los nodos pendientes según waypoint_index
+            const mapped = pending.map((p, idx) => {
+              const wp = data.waypoints[idx + 1];
+              return { p, orderIdx: wp ? wp.waypoint_index : idx + 1 };
+            });
+            mapped.sort((a, b) => a.orderIdx - b.orderIdx);
+            const delivered = orders.filter(o => o.status === 'delivered');
+            orders = [...mapped.map((m, i) => ({ ...m.p, orderIndex: i + 1 })), ...delivered];
+            saveOrdersLocal();
+          }
+
+          let acumMin = 0;
+          const activePending = orders.filter(o => o.status !== 'delivered');
+          activePending.forEach((p, idx) => {
+            const leg = trip.legs[idx];
+            if (leg) {
+              acumMin += Math.max(1, Math.round(leg.duration / 60));
+              p.etaMin = acumMin;
+              p.distKm = (leg.distance / 1000).toFixed(2);
+            }
+          });
+
+          const totalKm = (trip.distance / 1000).toFixed(2);
+          const totalMin = Math.max(1, Math.round(trip.duration / 60));
+          document.getElementById('routeSummary').innerHTML =
+            `<b>${activePending.length} Nodos optimizados</b> • Circuito completo (ida + retorno): <b>${totalKm} km (~${totalMin} min)</b>`;
+          drawn = true;
+        }
+      }
+    } catch (e) {
+      console.warn('OSRM fallback', e);
+    }
+
+    if (!drawn) {
+      // Fallback local TSP (Nearest Neighbor Haversine)
+      let current = RESTAURANTE;
+      const remaining = [...pending];
+      const ordered = [];
+      let totalM = 0;
+      while (remaining.length) {
+        remaining.sort((a, b) => haversineMeters(current, a) - haversineMeters(current, b));
+        const next = remaining.shift();
+        const d = haversineMeters(current, next);
+        totalM += d;
+        next.distKm = (d / 1000).toFixed(2);
+        next.etaMin = Math.max(1, Math.round((totalM / 1000) / 25 * 60));
+        ordered.push(next);
+        current = next;
+      }
+      totalM += haversineMeters(current, RESTAURANTE);
+      const latlngs = [[RESTAURANTE.lat, RESTAURANTE.lng], ...ordered.map(o => [o.lat, o.lng]), [RESTAURANTE.lat, RESTAURANTE.lng]];
+      routePolyline = L.polyline(latlngs, { color: '#38bdf8', weight: 4, dashArray: '8,6' }).addTo(map);
+      document.getElementById('routeSummary').innerHTML =
+        `<b>${ordered.length} Nodos (línea directa)</b> • Estimado: <b>${(totalM/1000).toFixed(2)} km</b>`;
+    }
+
+    renderNodes();
+  }
+
+  function clearMapRoutes() {
+    if (routePolyline) { map.removeLayer(routePolyline); routePolyline = null; }
+    nodeMarkers.forEach(m => map.removeLayer(m));
+    nodeMarkers = [];
+  }
+
+  function drawGeoJsonRoute(geometry) {
+    const latlngs = geometry.coordinates.map(c => [c[1], c[0]]);
+    routePolyline = L.polyline(latlngs, { color: '#38bdf8', weight: 5, opacity: 0.9 }).addTo(map);
+    map.fitBounds(routePolyline.getBounds(), { padding: [40, 40] });
+  }
+
+  // === RENDER DE PARADAS / NODOS ===
+  function renderNodes() {
+    const list = document.getElementById('nodeList');
+    document.getElementById('nodeCount').textContent = orders.length;
+    list.innerHTML = '';
+
+    nodeMarkers.forEach(m => map.removeLayer(m));
+    nodeMarkers = [];
+
+    let firstPendingAssigned = false;
+
+    orders.forEach((o, idx) => {
+      const isDelivered = o.status === 'delivered';
+      const isActive = !isDelivered && !firstPendingAssigned;
+      if (isActive) firstPendingAssigned = true;
+
+      const markerHtml = `<div style="background:${isDelivered ? '#22c55e' : (o.status === 'near' ? '#38bdf8' : '#e63946')};color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.4);">${idx + 1}</div>`;
+      const m = L.marker([o.lat, o.lng], {
+        icon: L.divIcon({ className: '', html: markerHtml, iconSize: [28, 28], iconAnchor: [14, 14] })
+      }).addTo(map).bindPopup(`<b>Nodo ${idx + 1}: ${o.cliente}</b><br>${o.dir}<br>${o.valor}`);
+      nodeMarkers.push(m);
+
+      const statusBadge = isDelivered
+        ? `<span class="status-tag st-done">Entregado</span>`
+        : (o.status === 'near'
+          ? `<span class="status-tag st-near">A 1 min</span>`
+          : `<span class="status-tag st-pending">Pendiente</span>`);
+
+      const div = document.createElement('div');
+      div.className = `node-item ${isDelivered ? 'delivered' : ''} ${isActive ? 'active-stop' : ''}`;
+      div.innerHTML = `
+        <div class="node-top">
+          <div class="node-num">${idx + 1}</div>
+          <div class="node-info">
+            <div class="node-name">${o.cliente} ${statusBadge}</div>
+            <div class="node-addr">${o.dir}</div>
+            <div class="node-meta">
+              <span>💰 ${o.valor}</span>
+              ${o.tel ? `<span>📞 ${o.tel}</span>` : ''}
+              ${o.etaMin ? `<span>⏱️ ~${o.etaMin} min (${o.distKm || '?'} km)</span>` : ''}
+            </div>
+          </div>
+        </div>
+        <div class="node-actions">
+          <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=${o.lat},${o.lng}" target="_blank">🧭 Maps</a>
+          ${!isDelivered ? `<button class="btn btn-warn btn-sm" onclick="markNear('${o.id}')">📣 A 1 min</button>` : ''}
+          ${!isDelivered ? `<button class="btn btn-ok btn-sm" onclick="markDelivered('${o.id}')">✅ Entregado</button>` : ''}
+          ${currentMode === 'admin' ? `<button class="btn btn-ghost btn-sm" onclick="removeOrder('${o.id}')">🗑️</button>` : ''}
+        </div>
+      `;
+      list.appendChild(div);
+    });
+  }
+
+  async function markNear(id, auto = false) {
+    const o = orders.find(x => x.id === id);
+    if (!o || o.status === 'delivered') return;
+    o.status = 'near';
+    o.notifiedNear = true;
+    saveOrdersLocal();
+    renderNodes();
+    broadcastState('near', { id, cliente: o.cliente, dir: o.dir });
+    if (currentMode === 'admin') {
+      await sendTelegramAlert(`🛵 *Domicilio a 1 minuto*\n• Cliente: *${o.cliente}*\n• Dirección: ${o.dir}`);
+    }
+    if (!auto) showToast(`Aviso "a 1 min" enviado (${o.cliente})`);
+  }
+
+  async function markDelivered(id) {
+    const o = orders.find(x => x.id === id);
+    if (!o) return;
+    o.status = 'delivered';
+    saveOrdersLocal();
+    await optimizeAndDrawRoute(false);
+    broadcastState('delivered', { id, cliente: o.cliente, dir: o.dir });
+    if (currentMode === 'admin') {
+      await sendTelegramAlert(`✅ *Domicilio entregado*\n• Cliente: *${o.cliente}*\n• Dirección: ${o.dir}\n• Valor: ${o.valor}`);
+    }
+    showToast(`Entregado: ${o.cliente}`);
+  }
+
+  function removeOrder(id) {
+    orders = orders.filter(x => x.id !== id);
+    saveOrdersLocal();
+    optimizeAndDrawRoute(true);
+    broadcastState('orders_sync');
+  }
+
+  function clearDelivered() {
+    orders = orders.filter(x => x.status !== 'delivered');
+    saveOrdersLocal();
+    optimizeAndDrawRoute(true);
+    broadcastState('orders_sync');
+  }
+
+  // === GPS EN VIVO DEL DOMICILIARIO ===
+  function toggleDriverGPS() {
+    if (gpsWatchId !== null) {
+      navigator.geolocation.clearWatch(gpsWatchId);
+      gpsWatchId = null;
+      document.getElementById('btnToggleGps').textContent = '▶️ Iniciar GPS en Vivo';
+      document.getElementById('gpsStats').textContent = 'GPS apagado';
+      return;
+    }
+    if (!navigator.geolocation) {
+      return showToast('Tu navegador no soporta GPS');
+    }
+    document.getElementById('btnToggleGps').textContent = '⏹️ Detener GPS';
+    document.getElementById('gpsStats').textContent = 'Buscando señal…';
+    gpsWatchId = navigator.geolocation.watchPosition(
+      (pos) => {
+        const lat = pos.coords.latitude;
+        const lng = pos.coords.longitude;
+        const acc = Math.round(pos.coords.accuracy || 0);
+        updateDriverMarker(lat, lng);
+        document.getElementById('gpsStats').textContent = `Activo (±${acc}m)`;
+        broadcastState('gps', { lat, lng, acc, ts: Date.now() });
+
+        // Verificar proximidad (< 250 m) al siguiente nodo pendiente
+        const nextStop = orders.find(o => o.status === 'pending' && !o.notifiedNear);
+        if (nextStop) {
+          const dist = haversineMeters({ lat, lng }, nextStop);
+          if (dist <= 250) {
+            markNear(nextStop.id, true);
+          }
+        }
+      },
+      (err) => {
+        document.getElementById('gpsStats').textContent = 'Error GPS: ' + err.message;
+      },
+      { enableHighAccuracy: true, maximumAge: 3000, timeout: 10000 }
+    );
+  }
+
+  function updateDriverMarker(lat, lng) {
+    driverPos = { lat, lng };
+    document.getElementById('chipDriver').textContent = `🛵 Domiciliario: ${lat.toFixed(4)}, ${lng.toFixed(4)}`;
+    if (!driverMarker) {
+      const icon = L.divIcon({
+        className: '',
+        html: `<div style="background:#38bdf8;color:#082f49;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;border:2px solid #fff;box-shadow:0 0 14px #38bdf8;">🛵</div>`,
+        iconSize: [34, 34],
+        iconAnchor: [17, 17]
+      });
+      driverMarker = L.marker([lat, lng], { icon }).addTo(map).bindPopup('Domiciliario en vivo');
+    } else {
+      driverMarker.setLatLng([lat, lng]);
+    }
+  }
+
+  // === SINCRONIZACIÓN EN TIEMPO REAL (ntfy.sh SSE) ===
+  function broadcastState(type, payload = {}) {
+    const msg = JSON.stringify({
+      type,
+      sender: currentMode,
+      orders: type === 'orders_sync' ? orders : undefined,
+      payload
+    });
+    fetch(`https://ntfy.sh/${encodeURIComponent(roomId)}`, {
+      method: 'POST',
+      body: msg
+    }).catch(() => {});
+  }
+
+  function connectSync() {
+    if (eventSource) eventSource.close();
+    eventSource = new EventSource(`https://ntfy.sh/${encodeURIComponent(roomId)}/sse`);
+    eventSource.onopen = () => {
+      document.getElementById('syncDot').className = 'dot live';
+      document.getElementById('syncStatus').textContent = 'En vivo';
+    };
+    eventSource.onerror = () => {
+      document.getElementById('syncDot').className = 'dot warn';
+      document.getElementById('syncStatus').textContent = 'Reconectando…';
+    };
+    eventSource.onmessage = async (ev) => {
+      try {
+        const envelope = JSON.parse(ev.data);
+        if (!envelope.message) return;
+        const data = JSON.parse(envelope.message);
+        if (data.type === 'gps' && data.payload?.lat) {
+          updateDriverMarker(data.payload.lat, data.payload.lng);
+        } else if (data.type === 'orders_sync' && Array.isArray(data.orders) && data.sender !== currentMode) {
+          orders = data.orders;
+          saveOrdersLocal();
+          await optimizeAndDrawRoute(false);
+        } else if (data.type === 'near' && data.sender !== currentMode) {
+          const o = orders.find(x => x.id === data.payload?.id);
+          if (o) {
+            o.status = 'near';
+            o.notifiedNear = true;
+            saveOrdersLocal();
+            renderNodes();
+            if (currentMode === 'admin') {
+              await sendTelegramAlert(`🛵 *Domicilio a 1 minuto*\n• Cliente: *${o.cliente}*\n• Dirección: ${o.dir}`);
+            }
+          }
+        } else if (data.type === 'delivered' && data.sender !== currentMode) {
+          const o = orders.find(x => x.id === data.payload?.id);
+          if (o) {
+            o.status = 'delivered';
+            saveOrdersLocal();
+            await optimizeAndDrawRoute(false);
+            if (currentMode === 'admin') {
+              await sendTelegramAlert(`✅ *Domicilio entregado*\n• Cliente: *${o.cliente}*\n• Dirección: ${o.dir}\n• Valor: ${o.valor}`);
+            }
+          }
+        }
+      } catch (_) {}
+    };
+  }
+
+  // === TELEGRAM ALERTS (@MiniMonsaBot) ===
+  function configureTelegram() {
+    const curToken = localStorage.getItem('amante_tg_token') || '';
+    const curChat = localStorage.getItem('amante_tg_chat') || '6343796363';
+    const token = prompt('Token del Bot Telegram (@MiniMonsaBot) [se guarda solo en este dispositivo]:', curToken);
+    if (token === null) return;
+    const chat = prompt('Chat ID de Telegram para recibir alertas (6343796363 o 8839545503):', curChat);
+    if (chat === null) return;
+    localStorage.setItem('amante_tg_token', token.trim());
+    localStorage.setItem('amante_tg_chat', chat.trim());
+    showToast('Configuración de Telegram guardada localmente');
+  }
+
+  async function sendTelegramAlert(text) {
+    if (!document.getElementById('chkTelegram').checked) return;
+    const token = localStorage.getItem('amante_tg_token');
+    const chat = localStorage.getItem('amante_tg_chat') || '6343796363';
+    if (!token) return;
+    try {
+      await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ chat_id: chat, text, parse_mode: 'Markdown' })
+      });
+    } catch (_) {}
+  }
+
+  // Inicializar
+  setMode(currentMode);
+  connectSync();
+  optimizeAndDrawRoute(false);
+</script>
+</body>
+</html>
