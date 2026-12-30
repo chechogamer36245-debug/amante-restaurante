@@ -2397,7 +2397,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-30 11:31",
+    ultimaActualizacion: "2026-12-30 15:27",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2450,7 +2450,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Limpido", stock: 2, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Detergente", stock: 2, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Lavaloza", stock: 4, min: 1, und: "und" },
-      { cat: "Limpieza y aseo", prov: "ARA", nombre: "Limpia piso", stock: 2, min: 1, und: "und" },
+      { cat: "Limpieza y aseo", prov: "ARA", nombre: "Limpia piso", stock: 0, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Papel higienico", stock: 4, min: 1, und: "paq" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Papel de lavamanos", stock: 8, min: 1, und: "paq" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Desengrasante", stock: 2, min: 1, und: "und" },
@@ -2458,7 +2458,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Salón Clientes", prov: "Plásticos", nombre: "Palillos", stock: 2, min: 1, und: "caja" },
       { cat: "Salón Clientes", prov: "ARA", nombre: "Salero", stock: 12, min: 1, und: "und" },
       { cat: "Salón Clientes", prov: "La Rosa", nombre: "Dulces", stock: 2, min: 1, und: "paq" },
-      { cat: "Cocina y Bebidas", prov: "Pulpimorena", nombre: "Zumo de limon", stock: 7, min: 1, und: "L" },
+      { cat: "Cocina y Bebidas", prov: "Pulpimorena", nombre: "Zumo de limon", stock: 0, min: 1, und: "L" },
       { cat: "Cocina y Bebidas", prov: "El Nevado / Popular", nombre: "Panela", stock: 13.5, min: 1, und: "kg" }
     ]
   },
