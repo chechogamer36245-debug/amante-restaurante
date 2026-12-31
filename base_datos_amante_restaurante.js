@@ -2254,11 +2254,11 @@
             bannerNomina: `<strong>🔥 SEMANA 3 DICIEMBRE (14–19 Dic • 6 Jornadas • 412 Platos • $5.964.500 Ventas):</strong><br>Food Cost 30.98% ($1.847.846), Labor Cost 25.65% ($1.530.000), Aseo ($189.990), Extras ($123.200) → <strong>Utilidad operativa +$2.273.464 COP (+38.12%)</strong>.`
           },
           4: {
-            nombreSemana: "Semana 4: 21 al 31 Diciembre (Cierre de Mes • 388 Platos • +$1.418k)",
+            nombreSemana: "Semana 4: 21 al 31 Diciembre (Cierre de Mes • 388 Platos • +$1.392k)",
             subtituloSemana: "Semana 4 de Diciembre de 2026 (21 al 31 de Diciembre • Cierre de Mes: 8 Jornadas Lun 21 – Mié 30)",
-            cierre: "30.12.2026 • 15:35 (CIERRE DICIEMBRE 100% sincronizado: 24 jornadas, $21.065.000 ventas)",
+            cierre: "31.12.2026 • 08:22 (CIERRE DICIEMBRE 100% sincronizado: 24 jornadas, $21.065.000 ventas)",
             resumenPlatos: "388 Almuerzos servidos en 8 jornadas (Lun 21 – Mié 30 Dic)",
-            superavitBadge: "Superávit Operativo Sem 4: +$1.418.274 COP (+23.26%)",
+            superavitBadge: "Superávit Operativo Sem 4: +$1.392.474 COP (+22.84%)",
             margenBrutoBadge: "Labor Cost: 31.17% (Meta Óptima < 35%)",
             liquidezBadge: "Caja/Bancos Sem 4: $6.136.309 COP",
             badgePico: "Mar 29 Dic • 61 Platos ($915k)",
@@ -2278,8 +2278,8 @@
               foodCostSub: "$2.284.845 COP (cocina + bebidas/zumo limón/panela/agua/café/hielo)",
               laborCostPct: 31.17,
               laborCostSub: "$1.900.000 COP en 8 jornadas (Lun 21 – Mié 30)",
-              utilidad: 1418274,
-              utilidadSub: "+23.26% utilidad operativa (Semana 4 cierre de mes Lun 21 – Mié 30)",
+              utilidad: 1392474,
+              utilidadSub: "+22.84% utilidad operativa (Semana 4 cierre de mes Lun 21 – Mié 30)",
               liquidez: 6136309,
               liquidezSub: "Efectivo ($3.744.309) + Transferencias ($2.392.000) según Registro Dinero",
               capex: 2703670,
@@ -2311,10 +2311,10 @@
               nominaDetalle: "8 jornadas: Lun 21 ($260k) + Mar 22 ($230k) + Mié 23 ($260k) + Jue 24 ($230k) + Sáb 26 ($230k) + Lun 28 ($230k) + Mar 29 ($230k) + Mié 30 ($230k)",
               aseo: 185129,
               aseoDetalle: "Mar 22 Ara ($7.870) + Plásticos ($16k) + Mié 23 Plásticos ($18.072) + Mar 29 Plásticos ($122.287) + Mar 29 Ara ($16.400) + Mié 30 Ara ($4.500)",
-              extras: 308252,
-              extrasDetalle: "Surtitodo ($60.680) + MercadoLibre ($119.900) + La Rosa ($16.600) + Tejidos ($18.072) + Torta ($10k) + Ads ($23k) + Camibuzos ($60k)",
-              utilidadNeta: 1418274,
-              margenNetoPct: 23.26
+              extras: 334052,
+              extrasDetalle: "Surtitodo ($60.680) + MercadoLibre ($119.900) + La Rosa ($16.600) + Tejidos ($18.072) + Torta ($10k) + Ads ($23k) + Camibuzos ($60k) + Tauro ($25.8k)",
+              utilidadNeta: 1392474,
+              margenNetoPct: 22.84
             },
             ventasDiarias: [
               { fecha: "21.12.26", dia: "Lunes", corr: 46, vCorr: 597000, ejec: 4, vEjec: 103000, esp: 6, vEsp: 120000, emp: 24000, adic: 56000, efec: 484000, transf: 429000, total: 900000, platos: 56, mix: "46 Corr + 4 Ejec + 6 Esp", mixBadge: "badge-good" },
@@ -2373,7 +2373,8 @@
               { fecha: "30.12.26", cat: "Cocina", desc: "Fact. ZPOS-25943: 2 kg Lechuga Batavia Grande", prov: "Fruvacol", pago: "Efectivo", val: 9000, dest: "Cocina" },
               { fecha: "30.12.26", cat: "Cocina", desc: "Fact. J14B292543: Cebolla blanca 0.465kg ($2.32k) + Huevos x30 ($14.49k) + donación ($44)", prov: "Ara", pago: "Efectivo", val: 16850, dest: "Cocina" },
               { fecha: "30.12.26", cat: "Aseo", desc: "Fact. J14C080891: Lavaloza crema Agentex ($2.75k) + Toalla cocina Arbor ($1.75k)", prov: "Ara", pago: "Transferencia", val: 4500, dest: "Higiene" },
-              { fecha: "30.12.26", cat: "Cocina", desc: "Pernil 3.36kg ($33.6k) + Lomo ancho 0.765kg ($32.13k) + Hígado 1.205kg ($22.895k)", prov: "El Barcino", pago: "Transferencia", val: 88625, dest: "Cocina" }
+              { fecha: "30.12.26", cat: "Cocina", desc: "Pernil 3.36kg ($33.6k) + Lomo ancho 0.765kg ($32.13k) + Hígado 1.205kg ($22.895k)", prov: "El Barcino", pago: "Transferencia", val: 88625, dest: "Cocina" },
+              { fecha: "30.12.26", cat: "Extras", desc: "Fact. 7704 46408: 5 Cintas papel ($7.5k) + Tapete Bienvenido 3D ($15k) + Vela x10 ($3.3k)", prov: "Tauro (Soluciones MAF)", pago: "Transferencia", val: 25800, dest: "Local" }
             ],
             nominaDiaria: [
               { fecha: "21.12.26", dia: "Lunes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 7h), Martha ($30k, 8h), Camila ($30k, 4h)", total: 260000 },
@@ -2385,7 +2386,7 @@
               { fecha: "29.12.26", dia: "Martes", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 8h), Martha ($30k, 4h)", total: 230000 },
               { fecha: "30.12.26", dia: "Miércoles", equipo: "Jeydy ($90k, 8h), María ($60k, 8h), Karen ($50k, 8h), Martha ($30k, 8h)", total: 230000 }
             ],
-            bannerNomina: `<strong>🏆 CIERRE DICIEMBRE 2026 (24 Jornadas • 1.416 Platos • $21.065.000 Ventas):</strong><br>Sem 4 (8 jornadas): Food Cost 37.48% ($2.284.845), Labor Cost 31.17% ($1.900.000) → <strong>Utilidad Sem 4 +$1.418.274 (+23.26%) • Utilidad Neta Mes +$4.209.810 COP (+19.98%)</strong>.`
+            bannerNomina: `<strong>🏆 CIERRE DICIEMBRE 2026 (24 Jornadas • 1.416 Platos • $21.065.000 Ventas):</strong><br>Sem 4 (8 jornadas): Food Cost 37.48% ($2.284.845), Labor Cost 31.17% ($1.900.000) → <strong>Utilidad Sem 4 +$1.392.474 (+22.84%) • Utilidad Neta Mes +$4.184.010 COP (+19.86%)</strong>.`
           }
         }
       }
@@ -2400,7 +2401,7 @@ const AMANTE_RESTAURANTE_DB = {
   meta: {
     restaurante: "Amante Restaurante",
     moneda: "COP",
-    ultimaActualizacion: "2026-12-30 16:11",
+    ultimaActualizacion: "2026-12-31 08:22",
     costosFijosNoviembreNotion: {
       renta: 900000,
       luz: 614000,
@@ -2426,7 +2427,7 @@ const AMANTE_RESTAURANTE_DB = {
             { fecha: "2026-12-02", concepto: "Sueldo / Retiro Sergio (Notion)", valor: 543500 }
     ],
     ajusteCajaBase: {
-      diciembre: { efectivo: 4329000, transf: 362600 }
+      diciembre: { efectivo: 4329000, transf: 296000 }
     },
     obligacionesLegales2027: [
       { id: "camara-2027", titulo: "Renovación Cámara de Comercio", entidad: "Cámara de Comercio de Neiva", fechaLimite: "2027-03-31", fechaTexto: "Hasta 31 Mar 2027", categoria: "Registro Mercantil", nota: "Renovación anual obligatoria de matrícula mercantil y establecimiento de comercio (enero a marzo)." },
@@ -2449,7 +2450,7 @@ const AMANTE_RESTAURANTE_DB = {
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Porta Cubierto Bio", stock: 4, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Servilletas", stock: 1, min: 1, und: "paq" },
       { cat: "Empaques para almuerzos", prov: "Plásticos", nombre: "Bolsa de basura", stock: 1, min: 1, und: "paq" },
-      { cat: "Empaques para almuerzos", prov: "Papelería", nombre: "Cinta Papel", stock: 2, min: 1, und: "rollo" },
+      { cat: "Empaques para almuerzos", prov: "Papelería", nombre: "Cinta Papel", stock: 7, min: 1, und: "rollo" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Limpido", stock: 2, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Detergente", stock: 2, min: 1, und: "und" },
       { cat: "Limpieza y aseo", prov: "ARA", nombre: "Lavaloza", stock: 4, min: 1, und: "und" },
